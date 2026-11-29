@@ -997,6 +997,62 @@ ul.category-list {
   .archive .timeline-item { padding: 9px 10px 9px 1rem; }
 }
 
+/* ================= 归档页「最新 / 最热」切换（archive-sort.js） ================= */
+
+/* 一体化分段条（track 容器）：灰渐变轨道 + 外描边 + 内凹阴影，选中段蓝渐变实底在 3px 缓冲内浮起 */
+.archive .archive-sort {
+  display: flex; justify-content: center; margin: 22px 0 32px;
+}
+.archive .archive-sort__track {
+  display: inline-flex; padding: 3px; border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-gray-200, #f5f6f7), var(--color-gray-260, #eceef0));
+  border: 1px solid rgba(0, 0, 0, .06);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, .07);
+}
+.archive .archive-sort__btn {
+  cursor: pointer; padding: 8px 32px;
+  font-size: 14.5px; font-weight: 500; line-height: 1.6;
+  color: var(--color-gray-600, #8d949e);
+  background: transparent; border: none; border-radius: 999px;
+  transition: color .2s, background-color .2s, box-shadow .2s;
+}
+.archive .archive-sort__btn:hover { color: var(--color-gray-900, #3b4048); }
+.archive .archive-sort__btn.is-active,
+.archive .archive-sort__btn.is-active:hover {
+  color: #fff; font-weight: 600;
+  background: linear-gradient(180deg, #56b6ff 0%, #1b9ef3 55%, #1789e0 100%);
+  box-shadow:
+    0 2px 8px rgba(27, 158, 243, .32),
+    inset 0 1px 0 rgba(255, 255, 255, .4);
+}
+
+/* 「最热」模式：隐藏年份分组头，日期胶囊换成序号（CSS counter 只在行卡片上递增，不受隐藏的年份头影响） */
+.archive .archive-timeline.pv-mode .timeline-year { display: none; }
+.archive .archive-timeline.pv-mode { counter-reset: pvrank; }
+.archive .archive-timeline.pv-mode .timeline-item { counter-increment: pvrank; }
+.archive .archive-timeline.pv-mode .timeline-item__time { display: none; }
+.archive .archive-timeline.pv-mode .timeline-item::before {
+  content: counter(pvrank);
+  width: auto; height: auto; border-radius: 6px;
+  background: none; box-shadow: none;
+  padding: 1px 8px; min-width: 26px; text-align: center;
+  flex: 0 0 auto;
+  font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums;
+  color: var(--color-gray-500, #a6abb2);
+  background-color: var(--color-gray-200, #f5f6f7);
+  transition: color .18s, background-color .18s;
+}
+/* TOP1-3 实底蓝强调（is-top3 由 JS 排序时标记） */
+.archive .archive-timeline.pv-mode .timeline-item.is-top3::before {
+  color: #fff; background-color: #1b9ef3;
+}
+.archive .archive-timeline.pv-mode .timeline-item:hover::before {
+  color: #1b9ef3; background-color: rgba(27, 158, 243, .12); box-shadow: none;
+}
+.archive .archive-timeline.pv-mode .timeline-item.is-top3:hover::before {
+  color: #fff; background-color: #1b9ef3;
+}
+
 /* ================= 文章页正文高级化（同四页设计语言） ================= */
 
 /* 内容大卡片：圆角 + 细边框 + 柔和阴影（首页列表卡透明，排除） */

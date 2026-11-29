@@ -5,7 +5,15 @@ block content
   div.archive
     h1.page-h1.archive-title= __('sidebar.archives') + ' · '
       span= site.posts.length
-    p.archive-sub 按时间倒序排列 · 持续更新中
+    p.archive-sub 全部长文 · 持续更新中
+
+    //- 排序切换：默认时间序（静态 HTML，SEO 不受影响），「最热」由 archive-sort.js 拿 pv.js 批量数据前端重排
+    div.archive-sort
+      div.archive-sort__track
+        button.archive-sort__btn.is-active(type="button" data-sort="time" aria-pressed="true") 🗓️ 最新
+        button.archive-sort__btn(type="button" data-sort="pv" aria-pressed="false") 🔥 最热
 
     - var posts = theme.post_list.paginate.archives ? page.posts.data : site.posts.data;
     +archive-timeline(posts)
+
+  script(defer src=url_for('/js/archive-sort.js'))

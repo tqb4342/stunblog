@@ -166,7 +166,7 @@ Suno（AI 音乐，138.88 元/月）、SEOGPT（搜索+GPT 内容生成，88.88 
 
 - 想用 ChatGPT Plus / Claude，但嫌官方贵、付款麻烦
 - 重度 AI 用户，需要独享账号稳定干活
-- 想一个平台管理多个 AI 和流媒体账号——[奈飞合租](/netflix-guide/)、[爆米花五平台](/popcorn-guide/)都能一起搞定，都是环球巴士家的东西
+- 想一个平台管理多个 AI 和流媒体账号——[奈飞合租](/netflix-guide/)、[爆米花五平台](/popcorn-guide/)、[iCloud+ 合租](/icloud-guide/)都能一起搞定，都是环球巴士家的东西
 - 第一次上车，想选个运营七年、有赔付承诺的老平台
 
 👉 [直达环球巴士，配合优惠码 Tanqingbo 使用](http://cn.goingbus.com/?s=wX0haoloon)

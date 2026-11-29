@@ -43,6 +43,9 @@
       .then(function (r) { return r.json(); })
       .then(function (d) {
         if (!d || !d.pvs) return;
+        // 归档页「最热」排序（archive-sort.js）从这里取数：先落 window 再广播事件，两边竞态都覆盖
+        window.__pvData = d.pvs;
+        try { document.dispatchEvent(new CustomEvent("pv-batch-loaded")); } catch (e) {}
         for (var i = 0; i < els.length; i++) {
           var p = els[i].getAttribute("data-pv-path");
           if (d.pvs[p] !== undefined) {
