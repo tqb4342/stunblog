@@ -134,7 +134,7 @@ block content
       itemList.numberOfItems = pos;
     script(type="application/ld+json").
       !{JSON.stringify(itemList)}
-    // SEO：FAQPage 结构化数据（与正文「常见问题」3 问保持同步）
+    // SEO：FAQPage 结构化数据（与正文「常见问题」4 问保持同步）
     -
       var aiNavFaq = {
         "@context": "https://schema.org",
@@ -142,7 +142,8 @@ block content
         "mainEntity": [
           { "@type": "Question", "name": "这个页面会持续更新吗？", "acceptedAnswer": { "@type": "Answer", "text": "会。工具停止服务会移除，值得关注的新工具会补进来，页面上标注了最后更新时间和收录总数。建议收藏本页，需要时回来查最新版本。" } },
           { "@type": "Question", "name": "为什么有些知名工具没有收录？", "acceptedAnswer": { "@type": "Answer", "text": "本站只收录自己确认过官方网址和基本可用性的工具，宁缺毋滥。工具导航站最怕死链，缺一个工具的损失远小于点开一条失效链接。" } },
-          { "@type": "Question", "name": "「实测」标记是什么意思？", "acceptedAnswer": { "@type": "Answer", "text": "表示这个工具本站深度用过，并写成了完整教程。徽章直接链到对应文章，配置步骤、避坑点、适用人群都在里面。" } }
+          { "@type": "Question", "name": "「实测」标记是什么意思？", "acceptedAnswer": { "@type": "Answer", "text": "表示这个工具本站深度用过，并写成了完整教程。徽章直接链到对应文章，配置步骤、避坑点、适用人群都在里面。" } },
+          { "@type": "Question", "name": "工具太多眼花缭乱，怎么快速锁定适合我的？", "acceptedAnswer": { "@type": "Answer", "text": "先按场景进分类（聊天、写代码、做图、做视频），再用三条原则筛：先免费后付费、看更新频率、少而精。想省事的看本站《AI 工具总览》——按懂概念、选模型、按场景用组织，主流模型能力对比和选型逻辑都在里面。" } }
         ]
       };
     script(type="application/ld+json").

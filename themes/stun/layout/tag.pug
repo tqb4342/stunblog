@@ -5,6 +5,14 @@ block content
   div.archive.tagpage
     h1.page-h1.archive-title= `${__('page.tags')} · `
       span= page.tag
-    p.archive-sub= `共 ${page.posts.length} 篇 · 按时间倒序排列`
+    p.archive-sub= `共 ${page.posts.length} 篇`
+
+    //- 排序切换：默认时间序（静态 HTML），「最热」由 archive-sort.js 拿 pv.js 批量数据前端重排（当前页内）
+    div.archive-sort
+      div.archive-sort__track
+        button.archive-sort__btn.is-active(type="button" data-sort="time" aria-pressed="true") 🗓️ 最新
+        button.archive-sort__btn(type="button" data-sort="pv" aria-pressed="false") 🔥 最热
 
     +archive-timeline(page.posts.data)
+
+  script(defer src=url_for('/js/archive-sort.js'))
