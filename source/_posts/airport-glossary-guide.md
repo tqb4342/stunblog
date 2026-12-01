@@ -269,6 +269,8 @@ Clash 运行时暴露本地控制接口，常见面板：**Yacd**（最轻量的
 
 调试手段：Clash 面板的日志窗口（开 verbose 级别）看连接细节；`ping`、`tracert` 测连通性；命令行跑 `curl -v` 看握手信息。
 
+上面这些只是「连不上」这一种情况。实际用的时候症状五花八门：显示已连接却全打不开、浏览器能用但 App 不行、YouTube 能开 ChatGPT 不行、延迟低速度慢——按症状逐个拆的排查顺序，看 [Clash 排障指南](/clash-troubleshooting/)。
+
 ## 进阶篇：GeoIP、GeoSite 与隐私
 
 ### GeoIP 与 GeoSite

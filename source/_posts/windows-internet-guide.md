@@ -28,7 +28,7 @@ related:
     text: Clash 协议对比：VMess/VLESS/Trojan/Reality 怎么选
 ---
 
-> 🖥️ 这篇写给**纯小白**：手上只有一台 Windows 电脑，别的什么都没有。从注册、下载、配置到第一次打开 Google，每一步都配图，照着点就行。已经会翻墙、只是某工具连不上的，直接看 [AI 编程工具网络配置](/ai-tools-network-guide/) 那篇更对症。
+> 🖥️ 这篇写给**纯小白**：手上只有一台 Windows 电脑，别的什么都没有。从注册、下载、配置到第一次打开 Google，每一步都配图，照着点就行。已经会翻墙、只是某工具连不上的，直接看 [AI 编程工具网络配置](/ai-tools-network-guide/) 那篇更对症；已经配好、显示已连接却打不开网页或者个别 App 用不了的，看 [Clash 排障指南](/clash-troubleshooting/)。
 
 <!-- more -->
 
