@@ -20,6 +20,8 @@ faq:
   - q: "不翻墙能用 Telegram 搜索机器人吗？"
     a: "不能。Telegram 本身在国内被墙，搜索机器人是 Telegram 内的功能，前提是网络先通。Windows 电脑、iPhone、安卓的配置教程本站都有，先走通网络再回来挑机器人。"
 related:
+  - slug: telegram-search-guide
+    text: Telegram 搜索教程：搜索机器人用法与找群技巧
   - slug: telegram-register-guide
     text: Telegram 注册教程：大陆收不到验证码怎么办、下载到加群全解
   - slug: best-vpn-guide
@@ -171,6 +173,8 @@ https://t.me/jisou
 搜出来的结果里，视频、图片、文件都是直接可下载的；群组和频道也都是公开可搜的：
 
 ![搜索公开的群组和频道](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/tg-search-groups-results.webp)
+
+想按兴趣分类挑群、或者想知道机器人是怎么收录群组和聊天记录的，看 [Telegram 搜索教程](/telegram-search-guide/)。
 
 ## 筛选按钮：那排小图标是什么
 
