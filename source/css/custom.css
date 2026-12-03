@@ -1167,6 +1167,12 @@ ul.category-list {
   overflow: hidden;
 }
 .post-body th { background: var(--color-gray-200); }
+/* 首列（标签列）禁止断词：正文 break-word 会把 Windows/Android 从中间断开 */
+.post-body th:first-child,
+.post-body td:first-child {
+  word-break: normal;
+  overflow-wrap: normal;
+}
 
 /* 分隔线：渐隐线 */
 .post-body hr {
