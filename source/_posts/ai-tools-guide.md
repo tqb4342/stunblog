@@ -1,11 +1,11 @@
 ---
 title: AI 工具哪个好用（2026）：ChatGPT、Gemini、Kimi 实测对比与选型指南
 date: 2026-11-27 10:30:00
-updated: 2026-11-27 10:30:00
+updated: 2026-12-07 21:40:00
 categories: AI工具
 tags: [AI工具, ChatGPT, GPT-6.2, Gemini, Kimi, Claude, DeepSeek, 大模型, AI Agent, 新手入门]
 keywords: AI工具,ai工具哪个好用,ai工具排行榜,免费ai工具,ai工具怎么选,2026 ai工具,ai软件有哪些,ChatGPT,GPT-6.2,GPT-6.2 Astra,Gemini,Kimi,K3.1 Pro,Claude Opus 5.5,DeepSeek,豆包,国产大模型,ai工具推荐,ai工具集,AI Agent,ai编程工具,新手ai工具,ai办公工具,大模型对比,ai软件
-description: 2026 年 11 月口径的 AI 工具选型总览：ChatGPT（GPT-6.2 Astra 降价 20%）、Gemini、Kimi K3.1 Pro、Claude Opus 5.5、DeepSeek 等主流模型怎么选、免费还是付费、国内怎么访问，附写作/PPT/编程/Agent 场景速配与新手入门路径，全部结论来自站内 16 篇实测。
+description: 2026 年 11 月口径的 AI 工具选型总览：ChatGPT（GPT-6.2 Astra 降价 20%）、Gemini、Kimi K3.1 Pro、Claude Opus 5.5、DeepSeek 等主流模型怎么选、免费还是付费、国内怎么访问，附写作/PPT/编程/Agent 场景速配与新手入门路径，全部结论来自站内 18 篇实测。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aitoolsguide.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aitoolsguide.webp]
 related:
@@ -37,7 +37,7 @@ faq:
 ---
 
 > 📚 本文是本站 **「AI 工具」专题的总览枢纽页（Pillar Page）**，汇总站内 ChatGPT、Gemini、Kimi、Claude、DeepSeek 等实测文章，按「懂概念 → 选模型 → 按场景用」组织。想知道某个工具的详细用法，从这里的链接进去；想查 102 个工具的完整目录，用 [AI 工具箱导航](/ai-tools/)。
-> ✍️ 最后更新：2026 年 11 月 27 日（GPT-6.2 / K3.1 Pro / Opus 5.5 口径）｜ 阅读约 8 分钟
+> ✍️ 最后更新：2026 年 12 月 7 日（GPT-6.2 / K3.1 Pro / Opus 5.5 口径，新增 Gemini 上手篇）｜ 阅读约 8 分钟
 
 <!-- more -->
 
@@ -109,6 +109,7 @@ ChatGPT、Gemini 等海外工具在部分地区需要配合合规的网络访问
 
 - [ChatGPT 国内使用教程：访问、注册到上手](/chatgpt-vpn-guide/)
 - [GPT-6 Astra 国内怎么用：能力解读与购买](/gpt-6-astra/)
+- [Gemini 国内怎么用：地区限制、网络准备到免费上手](/gemini-guide/)
 - [Gemini 4 Argon 全解读：屠榜、价格与国内使用路径](/gemini-4-argon/)
 - 想系统了解整体访问方案 → [翻墙 VPN 选型总览（2026）](/best-vpn-guide/)，Windows 用户从 [Windows 网络配置教程](/windows-internet-guide/)起步
 
@@ -146,8 +147,9 @@ AI 画图工具怎么选（即梦、豆包、可灵、Midjourney、ChatGPT 五�
 - [GPT-6 Astra 国内怎么用](/gpt-6-astra/) ｜ [Computer Use 实战](/gpt-6-astra-computer-use/)
 - [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)
 
-**Google 系**（1 篇）：
+**Google 系**（2 篇）：
 
+- [Gemini 国内怎么用：地区限制、网络准备到免费上手](/gemini-guide/)
 - [Gemini 4 Argon 全解读](/gemini-4-argon/)
 
 **Claude 系**（2 篇）：

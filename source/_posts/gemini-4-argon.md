@@ -8,6 +8,8 @@ keywords: Gemini 4 Argon,Gemini 4,Argon,谷歌新模型,Gemini新模型,gemini 4
 description: 谷歌 2026 年 10 月发布的 Gemini 4 Argon：官方 18 项测试 12 项第一、100 万 token 输出业界第一、单任务成本只有 GPT-6 Astra 的六折。本文讲清跑分成色、第三方温差、开放节奏，以及国内用户现在能做什么准备。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gemini4.webp]
 related:
+  - slug: gemini-guide
+    text: Gemini 国内怎么用（2026）：地区限制、网络准备到免费上手
   - slug: gpt-6-astra
     text: GPT-6 Astra 国内使用指南：能力解读、上车到避坑
   - slug: chatgpt-vpn-guide
@@ -29,7 +31,7 @@ faq:
     a: "本体还没对普通用户开放。能做的准备：一是把网络环境弄好（开放后第一波挤爆的就是节点不稳的人）；二是先用上 Gemini 现役 3.8 Flash 熟悉生态；三是关注环球巴士这类合租平台动态，参考 ChatGPT 镜像的先例，Argon 开放后强度大概率很快挂上。"
 ---
 
-> 🤖 谷歌凌晨甩出一张 18 项测试 12 项第一的跑分表，但当天的第三方榜单上它和 GPT-6 Astra 打了个平手——官方屠榜，第三方打平，温差就是这篇文章要掰开讲的事。Argon 强在哪、什么时候能摸到、现在该做什么准备，下面说清楚。想看 OpenAI 同档对手的，直接对照 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)；网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/)。
+> 🤖 谷歌凌晨甩出一张 18 项测试 12 项第一的跑分表，但当天的第三方榜单上它和 GPT-6 Astra 打了个平手——官方屠榜，第三方打平，温差就是这篇文章要掰开讲的事。Argon 强在哪、什么时候能摸到、现在该做什么准备，下面说清楚。想看 OpenAI 同档对手的，直接对照 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)；现役 Gemini 还没用上的，先看 [Gemini 国内怎么用](/gemini-guide/)；网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/)。
 
 <!-- more -->
 
@@ -49,7 +51,7 @@ faq:
 
 但先别急着喊「谷歌王座回归」。第三方评测机构 Artificial Analysis 的智能指数里，Argon 53 分，和 GPT-6 Astra 打平，而 Claude Opus 5.5 拿 58 分仍然坐在第一。官方榜单和第三方榜单温差很大，这事后面细说。
 
-对国内用户最实际的一句话：**Argon 本体现在还用不了**（先开放给可信网络安全防御者，之后才是付费 API 和 AI Ultra 用户），但这段时间正好把网络和账号准备好，等它开放了第一时间上车。下面从头讲。
+对国内用户最实际的一句话：**Argon 本体现在还用不了**（先开放给可信网络安全防御者，之后才是付费 API 和 AI Ultra 用户），但这段时间正好把网络和账号准备好，等它开放了第一时间上车。网络、账号、节点地区三样具体怎么弄，[Gemini 国内怎么用](/gemini-guide/) 给了完整步骤。下面从头讲。
 
 ## 它是谁：Gemini 4 Argon 是什么
 
