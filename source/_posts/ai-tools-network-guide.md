@@ -147,7 +147,7 @@ rules:
 
 上面都建立在「你已经有代理工具和订阅」的前提上。还没有的，这节从零走一遍；只翻墙不折腾 AI 的，看通用版[Windows 翻墙教程](/windows-internet-guide/)就够了，那篇对小白更友好；手机端翻墙则看[安卓版教程](/android-internet-guide/)。整套东西就两样：**一个客户端（免费）+ 一个订阅（付费）**。
 
-订阅我用的是 [**一枝红杏**](https://order.yizhihongxing.org/aff.php?aff=4818)——香港公司运营、7 年+ 没断过流的老牌机场，Trojan 协议，节点对 ChatGPT / Claude / Codex 这类 AI 服务友好（这点正是本文场景最需要的），新用户还有 3 天 IEPL 专线试用，走完一套注册流程够用。
+订阅我用的是 [**一枝红杏**](https://order.yizhihongxing.org/aff.php?aff=4818)——运营六七年的老牌机场，支持 Trojan / Reality / Hysteria2，节点对 ChatGPT / Claude / Codex 这类 AI 服务友好（这点正是本文场景最需要的）。
 
 ### 第一步：注册账号
 

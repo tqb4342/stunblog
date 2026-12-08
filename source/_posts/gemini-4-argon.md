@@ -126,7 +126,7 @@ Harvey 法律 Agent 那项值得单独说：金融和法律是传统上最难自
 
 但这段时间有三件事可以准备：
 
-**第一，把网络环境弄稳**。Argon 开放后第一波挤爆的就是节点——参考 GPT-6 Astra 发布当天的盛况。看 Gemini 本身就需要稳定的网络环境，电脑端配置看 [Windows 网络教程](/windows-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；还没买订阅的，个人用推荐[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，99 元/年入门档，新用户有 3 天 IEPL 专线试用，够你把整个 Gemini 生态走一遍。节点怎么挑对 AI 服务友好，之前在 [AI 工具网络配置](/ai-tools-network-guide/) 里详细写过。
+**第一，把网络环境弄稳**。Argon 开放后第一波挤爆的就是节点——参考 GPT-6 Astra 发布当天的盛况。看 Gemini 本身就需要稳定的网络环境，电脑端配置看 [Windows 网络教程](/windows-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；还没买订阅的，个人用推荐[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，99 元/年入门档，运营六七年的老牌机场，支持 Trojan / Reality / Hysteria2。节点怎么挑对 AI 服务友好，之前在 [AI 工具网络配置](/ai-tools-network-guide/) 里详细写过。
 
 **第二，先用上现役 Gemini**。Gemini 3.8 Flash 的网页版现在就能免费用，入口收录在 [AI 工具箱](/ai-tools/)的对话分类里。Argon 开放后操作界面和账号体系是一样的，先熟悉生态不吃亏。
 

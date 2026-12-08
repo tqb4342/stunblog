@@ -52,7 +52,7 @@ faq:
 - **刷短视频**：TikTok（与抖音不互通）、YouTube Shorts、Instagram Reels
 - **看直播**：Twitch 是游戏直播老大，Kick 是新兴挑战者
 - **看剧看电影**：Netflix、Disney+、Hulu，订阅制，合租能把成本压到每月十几块
-- **全都不便宜？**：长视频、短视频、直播三类免费，只有流媒体和去广告服务要钱
+- **要花钱吗**：长视频、短视频、直播三类免费，只有流媒体和去广告服务要钱
 - **国内怎么看**：所有平台都无法直连，先把网络配好，各平台客户端教程文末给链接
 - **别浪费时间**：LiveLeak、Vine、MetaCafe、Viewster、UStream 都已关站，老攻略还在推
 
@@ -103,7 +103,7 @@ faq:
 
 全球短视频的绝对老大。国内用户要注意两件事：
 
-一是 TikTok 的访问门槛比别的平台高——它屏蔽得很彻底，拔卡、改语言时区、防 IP 泄漏一个都不能少，注册还需要海外手机号或邮箱。
+一是 TikTok 的访问门槛比别的平台高——它屏蔽得很彻底，拔卡、改语言时区、防 IP 泄漏一个都不能少，注册还需要海外手机号或邮箱。邮箱这条路最省事：自己注册看 [谷歌账号注册教程](/accounts-google/)，不想折腾的 [直接买现成 Gmail 账号](/gmail-buy-guide/)。
 
 二是它和抖音是两个独立产品，账号、内容、算法都不互通。抖音上刷到的内容，TikTok 上不一定有，反过来也一样。
 
@@ -163,7 +163,7 @@ Reels 借着 Instagram 的社交关系链，内容更偏生活方式；Shorts �
 上面所有平台在国内都无法直连，需要先解决网络问题。不知道从哪下手的，先看 [科学上网入门](/science-internet-guide/)——VPN、机场、VPS 三条路线怎么选讲得最清楚。确定走机场订阅路线之后，按平台看攻略：
 
 - 电脑端：[Windows 网络配置教程](/windows-internet-guide/)，从下载安装到订阅导入一条龙
-- iPhone：[iPhone 网络配置教程](/iphone-open-internet/)，含外区 Apple ID 相关准备
+- iPhone：[iPhone 网络配置教程](/iphone-open-internet/)，外区 Apple ID 相关准备也在那篇；这类 App 常常不在中国区上架，没买过美区 ID 的先看 [美区 Apple ID 购买教程](/apple-id-buy-guide/)
 - 安卓：[安卓网络配置教程](/android-internet-guide/)
 
 装好之后值得看的东西不止视频类。海外 AI 是现在最高频的用途，[AI 工具实测对比](/ai-tools-guide/) 按场景把 ChatGPT、Gemini、Kimi 几家怎么选讲清楚了。

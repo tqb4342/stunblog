@@ -116,7 +116,7 @@ GLB 可以理解成装好模型数据的文件包，形体、材质一起带走�
 
 **1. 网络条件先过关**
 
-分工里最贵的三层全是境外服务：Opus（Anthropic）、Codex（OpenAI）、Sonnet（Anthropic），国内直连连登录页都打不开。先配好稳定的代理环境再谈协作——没工具的，[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)这类老牌机场可以先用 3 天试用跑通全流程，Windows 端完整配置看 [Windows 翻墙教程](/windows-internet-guide/)；编辑器登录不了、转圈的，多半是代理没接管编辑器流量，解法在 [AI 编程工具网络配置](/ai-tools-network-guide/)。DeepSeek 倒是国内直连可用，这也是它能当「便宜劳动力」的前提之一。
+分工里最贵的三层全是境外服务：Opus（Anthropic）、Codex（OpenAI）、Sonnet（Anthropic），国内直连连登录页都打不开。先配好稳定的代理环境再谈协作——没工具的，[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818) 这类运营六七年的老牌机场（支持 Trojan / Reality / Hysteria2）就能跑通全流程，Windows 端完整配置看 [Windows 翻墙教程](/windows-internet-guide/)；编辑器登录不了、转圈的，多半是代理没接管编辑器流量，解法在 [AI 编程工具网络配置](/ai-tools-network-guide/)。DeepSeek 倒是国内直连可用，这也是它能当「便宜劳动力」的前提之一。
 
 **2. 工具链就位**
 
