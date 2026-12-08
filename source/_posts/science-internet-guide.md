@@ -9,6 +9,8 @@ description: 科学上网是什么？VPN、Clash 机场、VPS 自建三大方案
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-science-internet.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-science-internet.webp]
 related:
+  - slug: video-websites
+    text: 国外视频网站有哪些（2026）：短视频、直播与流媒体平台全盘点
   - slug: best-vpn-guide
     text: 翻墙VPN推荐（2026）：梯子怎么选、避坑清单到全平台安装
   - slug: clash-protocols-guide
@@ -205,3 +207,5 @@ faq:
 科学上网这事，信息噪音比技术难度大得多。一张对比表选定方案、一个口碑机场、对应平台的客户端教程走完三步，剩下的问题 90% 都能在排障指南里找到答案。
 
 本站「网络冲浪实践」系列每一篇都是自己跑完整轮流程才落笔的：选梯子、挑协议、看线路、查黑话、排故障，加上 Windows / 安卓 / iPhone 三个平台的安装教程，从这篇总览出发都能走到。
+
+网络通了之后看什么、装什么，是另一串问题：视频类平台按长视频、短视频、直播、流媒体四类盘在 [国外视频网站全盘点](/video-websites/)，账号和合租类装备在「冲浪装备」系列。
