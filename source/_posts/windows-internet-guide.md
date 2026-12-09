@@ -26,6 +26,8 @@ related:
     text: 谷歌账号(Gmail)注册教程：收不到验证码三招解决
   - slug: clash-protocols-guide
     text: Clash 协议对比：VMess/VLESS/Trojan/Reality 怎么选
+  - slug: science-internet-tutorial
+    text: 科学上网教程（2026）：新手上手五步、自建 VPS 换 IP 成本与合规边界
 ---
 
 > 🖥️ 这篇写给**纯小白**：手上只有一台 Windows 电脑，别的什么都没有。从注册、下载、配置到第一次打开 Google，每一步都配图，照着点就行。连「翻墙是什么、VPN 和机场差在哪」都还没概念的，先看 [科学上网入门](/science-internet-guide/) 把方案选了再回来；已经会翻墙、只是某工具连不上的，直接看 [AI 编程工具网络配置](/ai-tools-network-guide/) 那篇更对症；已经配好、显示已连接却打不开网页或者个别 App 用不了的，看 [Clash 排障指南](/clash-troubleshooting/)。

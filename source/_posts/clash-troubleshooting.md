@@ -17,6 +17,8 @@ related:
     text: Windows 翻墙教程（2026）：Clash Verge 从零配置
   - slug: ai-tools-network-guide
     text: AI 编程工具连不上？Trae / Cursor / Codex 网络配置
+  - slug: science-internet-tutorial
+    text: 科学上网教程（2026）：新手上手五步、自建 VPS 换 IP 成本与合规边界
 faq:
   - q: "Clash 显示已连接，但所有网站都打不开怎么办？"
     a: "按顺序查：当前模式是不是误开成了 Direct；系统代理是否真的开启；系统时间和时区是否正确；DNS 是否异常；节点本身是否可用。先切到一个明确可用的节点、用 Rule 模式打开 GitHub 或 YouTube，还打不开再换线路或地区。"

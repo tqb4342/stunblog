@@ -1,13 +1,13 @@
 ---
 title: 关于本站与作者
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 18 篇、网络冲浪实践教程 10 篇、Telegram 与账号合租装备指南 11 篇，另维护 102 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 18 篇、网络冲浪实践教程 11 篇、Telegram 与账号合租装备指南 11 篇，另维护 102 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>39</b><span>篇长文</span></div>
+  <div class="stat"><b>40</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>102</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
@@ -45,9 +45,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">网络冲浪实践</span>
-    <span class="lane-badge">10 篇</span>
+    <span class="lane-badge">11 篇</span>
   </div>
-  <p class="lane-desc">怎么更稳、更快地访问整个互联网：从入门选方案（VPN / 机场 / VPS），到 Windows / 安卓 / iPhone 三平台怎么配、挑协议、查黑话字典、连不上怎么排障都写了。</p>
+  <p class="lane-desc">怎么更稳、更快地访问整个互联网：从入门选方案（VPN / 机场 / VPS）、新手上手五步，到 Windows / 安卓 / iPhone 三平台怎么配、挑协议、查黑话字典、连不上怎么排障，再到自建 VPS 的换 IP 成本、安全习惯与合规边界都写了。</p>
   <p class="lane-links">
     <a href="/best-vpn-guide/">VPN 选型总览</a>
     <a href="/windows-internet-guide/">Windows 科学上网教程</a>

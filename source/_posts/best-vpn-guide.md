@@ -57,7 +57,7 @@ VPN（虚拟私人网络）的原理一句话讲完：把你的流量加密后�
 
 ## 2026 年 11 月格局速览
 
-- **客户端**：Clash for Windows 停止维护后，Windows 首选 [Clash Verge Rev](/windows-internet-guide/)，安卓主流是 Clash Meta 系客户端
+- **客户端**：Clash for Windows 停止维护后，Windows 首选 [Clash Verge Rev](/windows-internet-guide/)，安卓主流是 Clash Meta 系客户端；装好之后从导入订阅到验证上线的完整流程，看 [科学上网教程（上手篇）](/science-internet-tutorial/)
 - **协议**：机场主力已是 Trojan / VLESS+Reality，抗封锁能力一档一档往上加——各协议具体差在哪，看 [Clash 协议对比](/clash-protocols-guide/)
 - **需求**：翻墙第一驱动力已经从看 YouTube 变成用海外 AI（GPT-6 Astra、Claude、Gemini），这类服务对节点质量的要求比看视频高得多——挑梯子时把「AI 可用」当硬指标
 
