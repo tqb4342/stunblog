@@ -106,7 +106,7 @@ related:
 
 - **注册 ChatGPT**：Gmail 是注册 ChatGPT 最顺的邮箱，没有之一。完整流程看 [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)，注册完想用 Codex 这类 AI 编程工具的，再看 [Codex 安装使用教程](/codex-install-guide/)
 - **注册 Telegram**：Gmail 同样可以用来注册电报，比 +86 手机号省心，注册流程看 [Telegram 注册教程](/telegram-register-guide/)
-- **注册 TikTok**：Gmail 注册 TikTok 最省事，全程不涉及手机号
+- **注册 TikTok**：Gmail 注册 TikTok 最省事，全程不涉及手机号，流程看 [TikTok 国内使用教程](/tiktok-guide/)
 - **Google Play 商店**：安卓用户下载海外 App 的官方渠道，配合美区账号想下什么下什么
 - **YouTube / Google Drive**：看视频、存文件，15GB 免费空间
 - **Gemini**：谷歌自家 AI，谷歌账号直接登录，免费额度够日常用；不过 AI 编辑器类工具对网络环境更挑剔，连不上的话看这篇排查：[AI 编程工具网络配置](/ai-tools-network-guide/)

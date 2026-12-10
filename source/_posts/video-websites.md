@@ -19,6 +19,8 @@ related:
     text: 翻墙VPN推荐（2026）：梯子怎么选、避坑清单到全平台安装
   - slug: ai-tools-guide
     text: AI 工具哪个好用（2026）：ChatGPT、Gemini、Kimi 实测对比与选型指南
+  - slug: tiktok-guide
+    text: TikTok 国内使用教程（2026）：拔卡设置、下载注册与成品号购买
 faq:
   - q: "国外视频网站有哪些值得看的？"
     a: "按类型分：长视频看 YouTube（备选 Vimeo、Dailymotion），短视频刷 TikTok、YouTube Shorts、Instagram Reels，直播看 Twitch 和 Kick，追剧看电影上 Netflix、Disney+、Hulu。免费的主力是 YouTube 和 TikTok，付费流媒体三巨头靠合租能把成本压到每月十几块。"
@@ -103,7 +105,7 @@ faq:
 
 全球短视频的绝对老大。国内用户要注意两件事：
 
-一是 TikTok 的访问门槛比别的平台高——它屏蔽得很彻底，拔卡、改语言时区、防 IP 泄漏一个都不能少，注册还需要海外手机号或邮箱。邮箱这条路最省事：自己注册看 [谷歌账号注册教程](/accounts-google/)，不想折腾的 [直接买现成 Gmail 账号](/gmail-buy-guide/)。
+一是 TikTok 的访问门槛比别的平台高——它屏蔽得很彻底，拔卡、改语言时区、防 IP 泄漏一个都不能少，注册还需要海外手机号或邮箱。邮箱这条路最省事：不想折腾的 [直接买现成 Gmail 账号](/gmail-buy-guide/)，想自己注册的看 [谷歌账号注册教程](/accounts-google/)。从拔卡设置、下载注册到买成品号的完整流程，单独写在 [TikTok 国内使用教程](/tiktok-guide/)。
 
 二是它和抖音是两个独立产品，账号、内容、算法都不互通。抖音上刷到的内容，TikTok 上不一定有，反过来也一样。
 

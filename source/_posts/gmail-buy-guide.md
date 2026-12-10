@@ -16,6 +16,8 @@ related:
     text: ChatGPT 国内使用教程：访问、注册到上手
   - slug: popcorn-guide
     text: 爆米花合租实测：五平台流媒体一年 314 元
+  - slug: tiktok-guide
+    text: TikTok 国内使用教程：拔卡设置、下载注册与成品号购买
 faq:
   - q: "买来的谷歌账号安全吗？会被卖家找回吗？"
     a: "有风险，这是事实——谷歌官方规则不允许账号买卖，安全依赖平台信誉加你的后续操作。把风险降到最低：到手立刻改密码、换绑自己的辅助邮箱、开两步验证，三步做完卖家想找回也难。另外别用买来的号绑支付类服务。"
@@ -110,7 +112,7 @@ faq:
 ## 五、这个 Gmail 能干什么
 
 - **注册 ChatGPT**：Gmail 是注册 ChatGPT 最顺的邮箱，没有之一，完整流程看 [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)
-- **注册其他海外服务**：TikTok、Discord、Midjourney……海外服务普遍认 Gmail
+- **注册其他海外服务**：TikTok（[使用教程](/tiktok-guide/)）、Discord、Midjourney……海外服务普遍认 Gmail
 - **Telegram 恢复邮箱**：TG 注册靠手机号，但两步验证的恢复邮箱绑一个 Gmail，忘了云端密码还有救——注册流程看 [Telegram 注册教程](/telegram-register-guide/)
 - **Google Play**：安卓用户下载海外 App 的官方渠道，美区号想下什么下什么
 - **YouTube / Drive / Gemini**：15GB 免费空间，谷歌全家桶一个号全通

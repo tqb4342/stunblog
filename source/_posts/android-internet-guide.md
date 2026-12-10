@@ -16,6 +16,8 @@ related:
     text: AI 编程工具网络配置：TUN 模式与节点挑选
   - slug: clash-protocols-guide
     text: Clash 协议对比：VMess/VLESS/Trojan/Reality 怎么选
+  - slug: tiktok-guide
+    text: TikTok 国内使用教程：拔卡设置、下载注册与成品号购买
 
 faq:
   - q: "安卓手机翻墙合法吗？"
@@ -130,7 +132,7 @@ faq:
 
 如果需要切换节点，点开第二个**代理**选项即可。
 
-之后便可以自由访问 Google、Twitter、Instagram、YouTube、Netflix、ChatGPT 等等这些平台了。手机上想认真用 ChatGPT 的，账号是第一关：[谷歌账号(Gmail)注册教程](/accounts-google/) 把收不到验证码这类坑都捋了一遍。这些平台里 TikTok 检测最严——除了 IP 还会查 SIM 卡、语言时区、定位，翻墙了也可能黑屏，需要额外处理。
+之后便可以自由访问 Google、Twitter、Instagram、YouTube、Netflix、ChatGPT 等等这些平台了。手机上想认真用 ChatGPT 的，账号是第一关：[谷歌账号(Gmail)注册教程](/accounts-google/) 把收不到验证码这类坑都捋了一遍。这些平台里 TikTok 检测最严——除了 IP 还会查 SIM 卡、语言时区、定位，翻墙了也可能黑屏，需要额外处理。手机怎么设置、怎么下载注册，看 [TikTok 国内使用教程](/tiktok-guide/)。
 
 ## 六、安卓客户端不止一个，怎么选
 
@@ -184,6 +186,6 @@ ChatGPT 正常开代理就能用，账号注册的完整流程看 [ChatGPT 国�
 1. [注册一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)（Lite 99 元/年）→ 复制订阅链接
 2. 官网知识库下载安卓客户端 ClashA
 3. 按第四节导入订阅、启动
-4. 浏览器开 Google 验证，通了收工；顺手注册个 Gmail 留着以后用：[谷歌账号(Gmail)注册教程](/accounts-google/)
+4. 浏览器开 Google 验证，通了收工；顺手备一个 Gmail 留着以后用，最省事的是 [直接买现成 Gmail](/gmail-buy-guide/)，想自己注册的看 [谷歌账号(Gmail)注册教程](/accounts-google/)
 5. 电脑端也想配齐的，看 [Windows 翻墙教程](/windows-internet-guide/)；电脑上跑 Trae / Cursor 这类 AI 编程工具连不上的，加看 [AI 编程工具网络配置](/ai-tools-network-guide/)；iPhone 用户看 [iPhone 科学上网教程](/iphone-open-internet/)——弄个外区 Apple ID 装 Spectre，订阅可以和安卓共用同一条
 6. 网络通了想玩 AI 的，翻 [AI 工具箱](/ai-tools/)——100 个工具按场景分好类，标「实测」的有完整教程

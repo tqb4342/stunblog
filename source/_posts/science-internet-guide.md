@@ -156,7 +156,7 @@ faq:
 
 - **AI 工具**：ChatGPT 从访问到注册上手看 [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)；各家大模型怎么选看 [AI 工具实测对比](/ai-tools-guide/)；AI 画图工具怎么选看 [AI 画图实测对比](/ai-image-guide/)；嫌官方订阅贵，合租和镜像怎么买看 [AI 大模型合租充值教程](/ai-llm-buy-guide/)。
 - **流媒体**：Netflix 注册观看到位价看 [Netflix 全教程](/netflix-guide/)；一次合租五平台（Netflix、Disney+、HBO 等）的玩法看 [爆米花合租实测](/popcorn-guide/)。
-- **账号体系**：谷歌账号注册看 [谷歌账号注册教程](/gmail-buy-guide/)；Telegram 注册、汉化到加群看 [Telegram 注册教程](/telegram-register-guide/)。
+- **账号体系**：谷歌邮箱最省事是直接买现成的，看 [谷歌邮箱购买教程](/gmail-buy-guide/)；Telegram 注册、汉化到加群看 [Telegram 注册教程](/telegram-register-guide/)。
 
 一句话建议：先把一两个高频需求跑顺，再扩展装备。别第一天就囤一堆账号，很多东西通了网之后并没有你以为的那么刚需。
 

@@ -96,7 +96,7 @@ Gemini 在国内用不了，是两个独立的原因叠在一起。搞混了就�
 
 **第 3 步：选对节点。** 这一步直接决定 Gemini 能不能用。优先美国节点，兼容性和功能完整度最好；日本、新加坡延迟低，日常对话没差别。**别选香港**，前面说过香港不在开放名单。
 
-**第 4 步：登录 Gemini。** 浏览器打开 gemini.google.com，用谷歌账号登录。没有谷歌账号的，[注册教程](/accounts-google/)在这；不想自己折腾的，[买现成 Gmail 账号](/gmail-buy-guide/)更省事，登录后 Gemini 就能用。
+**第 4 步：登录 Gemini。** 浏览器打开 gemini.google.com，用谷歌账号登录。没有谷歌账号的，[直接买现成 Gmail 账号](/gmail-buy-guide/)最省事，登录后 Gemini 就能用；想自己注册的，[注册教程](/accounts-google/)在这。
 
 用的时候保持代理连接不断，中途掉了会掉回地区提示。手机端想用的话，谷歌有 Gemini 的安卓和 iOS 应用，装好之后同样要求节点在支持地区——安卓端配置看 [安卓翻墙教程](/android-internet-guide/)，iPhone 端还要先备好美区 Apple ID，看 [iPhone 翻墙教程](/iphone-open-internet/)。
 

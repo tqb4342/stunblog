@@ -157,7 +157,7 @@ Clash Verge 开源免费，Windows 版下载地址（一枝红杏官方教程页
 
 1. [注册一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)→ 复制订阅链接
 2. 装 Clash Verge → 导入订阅 → 开系统代理 → 选香港/新加坡节点
-3. 浏览器开 Google 验证，通了收工；顺手注册个 Gmail 留着以后用：[谷歌账号(Gmail)注册教程](/accounts-google/)
+3. 浏览器开 Google 验证，通了收工；顺手备一个 Gmail 留着以后用，最省事的是 [直接买现成 Gmail](/gmail-buy-guide/)，想自己注册的看 [谷歌账号(Gmail)注册教程](/accounts-google/)
 4. 要用 AI 编程工具的，加一步开 TUN 模式：[网络配置进阶篇](/ai-tools-network-guide/)
 
 从零到通，就这四条。跑通之后你会发现，Windows 翻墙最难的不是操作，是选一个不跑路的机场——这步你已经替自己省掉了。网络通了接下来就是选工具，[AI 工具箱](/ai-tools/) 里按场景分好类，挑顺手的用。
