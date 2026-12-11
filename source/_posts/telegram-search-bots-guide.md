@@ -43,6 +43,11 @@ related:
 - **关键认知**：每个机器人的收录池不同，一个搜不到就换另一个，建议备 2-3 个
 - **讨厌广告**：选北极星搜索 @PolarisseekBot，最简洁
 - **前提**：Telegram 在国内被墙，网络没通的先看 [科学上网完全指南](/best-vpn-guide/)
+- **还没有 Telegram 账号**：嫌注册麻烦、或者收不到验证码的，直接在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 买一个现成的 Telegram 账号，39.88 元一个，到手就能用；想自己注册的看 [Telegram 注册教程](/telegram-register-guide/)
+
+![环球巴士社交类目：Telegram 成品号 39.88 元一个，同页还有 Apple ID、谷歌邮箱、TikTok、Twitter、Instagram、Facebook 成品号](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/goingbus-telegram-account.webp)
+
+进站后切到「社交」类目，Telegram 在第二排（价格为截图时的标价，以商品页为准）。
 
 ## 为什么需要搜索机器人
 
@@ -224,4 +229,4 @@ https://t.me/jisou
 
 Telegram 打开是空壳不是它的错——内容全在群组和频道里，而找到它们的钥匙就是搜索机器人。备 2-3 个（极搜打底 + 北极星去广告），把聊天列表分好组，这个「空壳」就开始有内容了。
 
-没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步；网络没通的，[Windows](/windows-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 三平台教程都在；搜资源是为了看剧的话，直接上 [爆米花合租](/popcorn-guide/) 更省心——Netflix、Disney+ 五平台一次订阅全解锁，不用一个个搜。嫌注册麻烦或需要多个账号的，也可以在 [账号星球](https://acc15864188.acceboy.com/) 直接买现成的 Telegram 账号，到手即用。
+没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步；网络没通的，[Windows](/windows-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 三平台教程都在；搜资源是为了看剧的话，直接上 [爆米花合租](/popcorn-guide/) 更省心——Netflix、Disney+ 五平台一次订阅全解锁，不用一个个搜。嫌注册麻烦或需要多个账号的，也可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号，到手即用。
