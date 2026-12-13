@@ -121,7 +121,7 @@ related:
 
 合租的代价是使用频次共享——高峰期别人用得猛，你可能排队。所以使用越频繁，越适合独享或人少的车。镜像站适合轻度用户，够用，但数据不沉淀在你自己的账号里。
 
-模型强度不用担心滞后：2026 年 9 月的 GPT-6 Astra、11 月降价 20% 的 [GPT-6.2 Astra](/gpt-62-astra-sol/)，镜像和合租渠道都是同步挂上的。想自己注册官方账号的，网络和支付两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)讲得最细；把 Codex 装进 Trae 里用起来的安装流程，看 [Codex 安装使用教程](/codex-install-guide/)。
+模型强度不用担心滞后：2026 年 9 月的 GPT-6 Astra、11 月降价 20% 的 [GPT-6.2 Astra](/gpt-62-astra-sol/)、12 月的 [GPT-6.3 Astra](/gpt-63-astra/)，镜像和合租渠道都是同步挂上的。想自己注册官方账号的，网络和支付两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)讲得最细；把 Codex 装进 Trae 里用起来的安装流程，看 [Codex 安装使用教程](/codex-install-guide/)。
 
 ### Claude：写代码的看这里
 
