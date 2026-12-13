@@ -44,7 +44,6 @@ faq:
 - **优惠码**：`Tanqingbo`，新用户首单 9 折
 - **入口**：[环球巴士官网](http://cn.goingbus.com/?s=wX0haoloon)
 - **想自己注册官方账号**：完整流程看 [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)
-- **最新进展**：12 月 12 日已更新到 GPT-6.3 Astra（订阅额度 3 倍、新增持续模式），看 [GPT-6.3 Astra 实测](/gpt-63-astra/)
 
 ## 先说结论
 

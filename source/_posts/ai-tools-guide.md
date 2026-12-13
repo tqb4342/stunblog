@@ -5,7 +5,7 @@ updated: 2026-12-07 21:40:00
 categories: AI工具
 tags: [AI工具, ChatGPT, GPT-6.2, Gemini, Kimi, Claude, DeepSeek, 大模型, AI Agent, 新手入门]
 keywords: AI工具,ai工具哪个好用,ai工具排行榜,免费ai工具,ai工具怎么选,2026 ai工具,ai软件有哪些,ChatGPT,GPT-6.2,GPT-6.2 Astra,Gemini,Kimi,K3.1 Pro,Claude Opus 5.5,DeepSeek,豆包,国产大模型,ai工具推荐,ai工具集,AI Agent,ai编程工具,新手ai工具,ai办公工具,大模型对比,ai软件
-description: 2026 年 11 月口径的 AI 工具选型总览：ChatGPT（GPT-6.2 Astra 降价 20%）、Gemini、Kimi K3.1 Pro、Claude Opus 5.5、DeepSeek 等主流模型怎么选、免费还是付费、国内怎么访问，附写作/PPT/编程/Agent 场景速配与新手入门路径，全部结论来自站内 19 篇实测。
+description: 2026 年 11 月口径的 AI 工具选型总览：ChatGPT（GPT-6.2 Astra 降价 20%）、Gemini、Kimi K3.1 Pro、Claude Opus 5.5、DeepSeek 等主流模型怎么选、免费还是付费、国内怎么访问，附写作/PPT/编程/Agent 场景速配与新手入门路径，全部结论来自站内 18 篇实测。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aitoolsguide.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aitoolsguide.webp]
 related:
