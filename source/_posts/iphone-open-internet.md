@@ -11,6 +11,7 @@ related:
   - slug: apple-id-buy-guide
     text: 美区苹果ID购买教程：安全使用与防封指南
   - slug: android-internet-guide
+  - slug: mac-internet-guide
     text: 安卓翻墙教程：ClashA 从零配置
   - slug: chatgpt-vpn-guide
     text: ChatGPT 国内使用教程：访问、注册到上手

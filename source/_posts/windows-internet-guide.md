@@ -21,6 +21,7 @@ related:
   - slug: windows-kuaili-guide
     text: 快狸机场 Windows 教程：官方客户端一键连接
   - slug: iphone-open-internet
+  - slug: mac-internet-guide
     text: iPhone 科学上网教程（2026）：订阅导入到一键连接
   - slug: accounts-google
     text: 谷歌账号(Gmail)注册教程：收不到验证码三招解决

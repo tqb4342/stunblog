@@ -8,6 +8,8 @@ network_card:
     text: 看配置教程
     url: /windows-internet-guide/
   links:
+    - text: Mac 翻墙教程
+      url: /mac-internet-guide/
     - text: 安卓翻墙教程
       url: /android-internet-guide/
     - text: iPhone 翻墙教程
@@ -31,11 +33,15 @@ categories:
         desc: OpenAI 出品，生态最全的 AI 对话产品
         tested: /chatgpt-vpn-guide/
         hot: true
+      - name: GPT-6.3 Astra
+        url: https://chatgpt.com/
+        desc: OpenAI 12 月新旗舰，额度翻 3 倍、Terminal-Bench 4.1 登顶，幻觉率涨到 64%
+        tested: /gpt63-astra/
+        hot: true
       - name: GPT-6.2 Astra
         url: https://chatgpt.com/
-        desc: OpenAI 最新旗舰，降价 20%，ARC-AGI-3 史上首个满分
+        desc: 上一代 Astra，降价 20%、ARC-AGI-3 史上首个满分
         tested: /gpt-62-astra-sol/
-        hot: true
       - name: Claude
         url: https://claude.ai/
         desc: Anthropic 出品，长文本与代码能力的第一梯队
@@ -43,14 +49,15 @@ categories:
       - name: Gemini
         url: https://gemini.google.com/
         desc: Google 出品，多模态与超长上下文见长
-        tested: /gemini-4-argon/
+        tested: /gemini-guide/
       - name: Kimi
         url: https://kimi.moonshot.cn/
         desc: 月之暗面出品，K3.1 Pro 智能指数全球第四，3D Make 草图变网页，免费用
         tested: /kimi-k31-pro-guide/
       - name: 豆包
         url: https://www.doubao.com/
-        desc: 字节出品的全能助手，免费额度大方
+        desc: 字节出品的全能助手，免费额度大方，抠图修图是隐藏强项
+        tested: /ai-image-guide/
       - name: 腾讯元宝
         url: https://yuanbao.tencent.com/
         desc: 腾讯出品，微信生态集成顺手
@@ -89,6 +96,10 @@ categories:
         url: https://claude.com/product/claude-code
         desc: Anthropic 的终端编程 Agent，工程化能力强
         tested: /claude-code-install-guide/
+      - name: DeepSeek Harness
+        url: https://github.com/deepseek-ai/deepseek-harness
+        desc: DeepSeek 开源的 Agent 运行时，模型、工具、界面全插件化可替换
+        tested: /deepseek-harness-guide/
       - name: Trae
         url: https://www.trae.cn/
         desc: 字节出品的 AI IDE，国内网络对它最友好
@@ -137,11 +148,13 @@ categories:
     tools:
       - name: 即梦
         url: https://jimeng.jianying.com/
-        desc: 抖音出品的免费 AI 图片创作工具
+        desc: 抖音出品的免费 AI 图片创作工具，中文带字图国内第一梯队
+        tested: /ai-image-guide/
         hot: true
       - name: Midjourney
         url: https://www.midjourney.com/
-        desc: 艺术风格生图的代名词
+        desc: 艺术风格生图的代名词，V8.1 网页版 4 秒出图
+        tested: /ai-image-guide/
       - name: LiblibAI
         url: https://www.liblib.art/
         desc: 国内领先的模型分享社区与在线生图平台
@@ -188,7 +201,8 @@ categories:
     tools:
       - name: 可灵 AI
         url: https://klingai.kuaishou.com/
-        desc: 快手出品的视频生成，运动幅度与物理真实感领先
+        desc: 快手出品的视频生成，运动幅度与物理真实感领先；图片 3.0 写实人像也是强项
+        tested: /ai-image-guide/
         hot: true
       - name: Seedance
         url: https://www.seed.bytedance.com/

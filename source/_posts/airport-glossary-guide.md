@@ -102,7 +102,7 @@ Clash 最初是基于 Go 语言的规则驱动代理客户端（原版核心 202
 |----------|------|------|
 | **Clash core** | 多平台 | 基础核心，命令行运行（已删库归档） |
 | **Clash for Windows (CFW)** | Windows | 经典图形界面（已停更，仍可用），接替它的客户端和新手上手流程见 [科学上网教程](/science-internet-tutorial/) |
-| **Clash Verge Rev** | Windows/macOS/Linux | 目前 Windows 主流选择 |
+| **Clash Verge Rev** | Windows/macOS/Linux | Windows 与 Mac 主流选择，[Mac 教程](/mac-internet-guide/) |
 | **Clash Meta（Mihomo）** | 多平台 | 新一代核心，支持 Reality、Hysteria2 |
 
 Windows 上从零装一个客户端的完整流程，看 [Windows 网络配置教程](/windows-internet-guide/)；想直接用机场官方客户端省事的，[快狸 Windows 教程](/windows-kuaili-guide/)四步走完。

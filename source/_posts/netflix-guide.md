@@ -36,7 +36,7 @@ related:
     text: Windows 网络配置教程：从零到流畅看奈飞
 ---
 
-> 📺 想看奈飞，拦在你面前的是三道墙：**节点**（奈飞按 IP 拒绝大陆访问）、**支付**（官方订阅不收支付宝和国内借记卡）、**价格**（美区 Premium 折合约 190 元/月）。这篇按「节点 → 账号 → 客户端」三步走完，每一步都给出最省事的路——账号这关，大部分人最后的选择都是 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 合租：支付宝直付，**最低 16 元/月看 4K**，新用户优惠码 `Tanqingbo` 再打 9 折。<!-- more -->网络还没配置好的，先从 [Windows](/windows-internet-guide/)、[安卓](/android-internet-guide/) 或 [iPhone](/iphone-open-internet/) 教程起步。
+> 📺 想看奈飞，拦在你面前的是三道墙：**节点**（奈飞按 IP 拒绝大陆访问）、**支付**（官方订阅不收支付宝和国内借记卡）、**价格**（美区 Premium 折合约 190 元/月）。这篇按「节点 → 账号 → 客户端」三步走完，每一步都给出最省事的路——账号这关，大部分人最后的选择都是 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 合租：支付宝直付，**最低 16 元/月看 4K**，新用户优惠码 `Tanqingbo` 再打 9 折。<!-- more -->网络还没配置好的，先从 [Windows](/windows-internet-guide/)、[Mac](/mac-internet-guide/)、[安卓](/android-internet-guide/) 或 [iPhone](/iphone-open-internet/) 教程起步。
 
 ## 30 秒速答
 
@@ -79,7 +79,7 @@ related:
 
 机场我实测用的是 [一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)：运营六七年的老牌机场，IEPL 专线，40 多个节点，支持流媒体解锁——先验证你能不能正常打开奈飞，再决定要不要长期付。怎么选机场的三条硬标准（稳定性、节点数量、协议），展开讲在 [翻墙 VPN 选型总览](/best-vpn-guide/)。
 
-各平台客户端怎么装，直接看对应教程：[Windows](/windows-internet-guide/) · [安卓](/android-internet-guide/) · [iPhone](/iphone-open-internet/)。
+各平台客户端怎么装，直接看对应教程：[Windows](/windows-internet-guide/) · [Mac](/mac-internet-guide/) · [安卓](/android-internet-guide/) · [iPhone](/iphone-open-internet/)。
 
 ## 第二步：账号，三条路差价 10 倍
 

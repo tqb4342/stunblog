@@ -14,6 +14,7 @@ related:
   - slug: airport-glossary-guide
     text: Clash 机场名词解释字典：节点/订阅/倍率/中转/原生IP 黑话全科普
   - slug: windows-internet-guide
+  - slug: mac-internet-guide
     text: Windows 翻墙教程（2026）：Clash Verge 从零配置
   - slug: ai-tools-network-guide
     text: AI 编程工具连不上？Trae / Cursor / Codex 网络配置

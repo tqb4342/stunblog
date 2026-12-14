@@ -9,6 +9,7 @@ description: 安卓手机怎么翻墙？从买节点（一枝红杏开通全流�
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/android-internet-banner.webp]
 related:
   - slug: windows-internet-guide
+  - slug: mac-internet-guide
     text: Windows 翻墙教程：Clash Verge 从零配置
   - slug: accounts-google
     text: 谷歌账号(Gmail)注册教程：收不到验证码三招解决

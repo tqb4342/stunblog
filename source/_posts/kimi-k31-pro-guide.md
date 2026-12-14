@@ -124,7 +124,7 @@ AI 碰金融翻车是老梗了——写摘要凑合，一遇到跨表公式和�
 
 **能力上**：3D 建模、终端 Agent、金融建模这些任务已经能和 GPT-6 Astra 正面交锋，部分高难度推理维度离最强闭源模型仍有差距——它不是全能冠军，但把分数、价格和「国内直接能用」放在一起算，是最理性的那个选择。
 
-**现实上**：这才是国产模型真正的护城河。K3.1 Pro 国内直连、免费额度就能用；Astra 和 Opus 得先有稳定的出海线路才能摸到。这也是它对看这个站的读者最实际的意义——**网络还没配置好的，K3.1 Pro 就是现在能直接上手的最强档**。想让家里网络达标的，从 [Windows 网络教程](/windows-internet-guide/) 或 [iPhone 网络教程](/iphone-open-internet/) 起步；安卓用户看 [安卓教程](/android-internet-guide/)。
+**现实上**：这才是国产模型真正的护城河。K3.1 Pro 国内直连、免费额度就能用；Astra 和 Opus 得先有稳定的出海线路才能摸到。这也是它对看这个站的读者最实际的意义——**网络还没配置好的，K3.1 Pro 就是现在能直接上手的最强档**。想让家里网络达标的，从 [Windows 网络教程](/windows-internet-guide/) 或 [Mac 网络教程](/mac-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 起步；安卓用户看 [安卓教程](/android-internet-guide/)。
 
 两边都想体验做对比的，各家模型按场景怎么选，[AI 工具选型总览](/ai-tools-guide/)有完整对照表；海外模型不用自己折腾账号：[环球巴士](http://cn.goingbus.com/?s=wX0haoloon) ChatGPT 镜像版 28.88 元/月起、Plus 合租 69.88 元/月，新用户首单 9 折，优惠码 `Tanqingbo`；想自己注册官方账号的完整流程看 [ChatGPT 国内使用教程](/chatgpt-vpn-guide/)。
 

@@ -92,7 +92,7 @@ Gemini 在国内用不了，是两个独立的原因叠在一起。搞混了就�
 - Windows：[Windows 翻墙教程](/windows-internet-guide/)
 - 安卓：[安卓翻墙教程](/android-internet-guide/)
 - iPhone：[iPhone 翻墙教程](/iphone-open-internet/)（需要先备好美区 Apple ID，[购买教程](/apple-id-buy-guide/)在这）
-- Mac：客户端和 Windows 同款 Clash Verge Rev，流程一致，直接照 [Windows 翻墙教程](/windows-internet-guide/) 走
+- Mac：[Mac 翻墙教程](/mac-internet-guide/)（Clash Verge Rev，Apple Silicon 要选对芯片版本）
 
 **第 3 步：选对节点。** 这一步直接决定 Gemini 能不能用。优先美国节点，兼容性和功能完整度最好；日本、新加坡延迟低，日常对话没差别。**别选香港**，前面说过香港不在开放名单。
 

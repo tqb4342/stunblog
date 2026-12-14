@@ -30,7 +30,7 @@ related:
     text: ChatGPT 国内使用教程：访问、注册到上手
 ---
 
-> 🚀 OpenAI 半夜放大招：**GPT-6.2 Astra 和 GPT-6.2 Sol** 双子发布——Astra 降价 20%、ARC-AGI-3 拿下史上第一个满分，同时它也是 OpenAI 第一个自己承认跨过「AI 自我改进」高风险红线的模型。这篇是 [GPT-6 Astra 全指南](/gpt-6-astra/)的续篇：上代讲「它多强」，这篇讲「半年后它变成了什么样，以及哪些账单和红线变了」。<!-- more -->还没解决网络的，先看 [Windows 网络教程](/windows-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓翻墙教程](/android-internet-guide/)。
+> 🚀 OpenAI 半夜放大招：**GPT-6.2 Astra 和 GPT-6.2 Sol** 双子发布——Astra 降价 20%、ARC-AGI-3 拿下史上第一个满分，同时它也是 OpenAI 第一个自己承认跨过「AI 自我改进」高风险红线的模型。这篇是 [GPT-6 Astra 全指南](/gpt-6-astra/)的续篇：上代讲「它多强」，这篇讲「半年后它变成了什么样，以及哪些账单和红线变了」。<!-- more -->还没解决网络的，先看 [Windows 网络教程](/windows-internet-guide/)、[Mac 网络教程](/mac-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓翻墙教程](/android-internet-guide/)。
 
 ## 30 秒速答
 

@@ -238,7 +238,7 @@ Opus 5.5 时代这句可以删了。它每次回复前都会思考，思考投�
 
 **国内怎么用上 Opus 5.5？**
 
-网页端需要先配好网络环境——还没配的，电脑端看 [Windows 翻墙教程](/windows-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；节点怎么挑对 Claude 友好，[AI 工具网络配置](/ai-tools-network-guide/) 里详细写过。网络通了再注册 Claude 账号；终端用户走 Claude Code，官方模型需订阅，不想付费的用 cc-switch 接 GLM/Kimi/DeepSeek 国产模型也能跑，安装全流程看 [Claude Code 安装配置教程](/claude-code-install-guide/)。
+网页端需要先配好网络环境——还没配的，电脑端看 [Windows 翻墙教程](/windows-internet-guide/) 或 [Mac 翻墙教程](/mac-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；节点怎么挑对 Claude 友好，[AI 工具网络配置](/ai-tools-network-guide/) 里详细写过。网络通了再注册 Claude 账号；终端用户走 Claude Code，官方模型需订阅，不想付费的用 cc-switch 接 GLM/Kimi/DeepSeek 国产模型也能跑，安装全流程看 [Claude Code 安装配置教程](/claude-code-install-guide/)。
 
 **聊着聊着模型变成了旧版，是被封号了吗？**
 

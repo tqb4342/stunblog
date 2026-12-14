@@ -32,7 +32,7 @@ related:
     text: Gemini 4 Argon 全解读：12 项屠榜与国内上车准备
 ---
 
-> 🖥️ GPT-6 Astra 发布会一堆 benchmark 里，最可能直接改掉你工作方式的是 Computer Use：**AI 自己操作电脑**，看屏幕、动鼠标、敲键盘，把一件事从头干到尾。这篇是 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)的姊妹篇——主文讲模型本身（能力、争议、价格），这篇只展开讲 Computer Use：能干什么、强在哪、国内怎么上手。<!-- more -->网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓翻墙教程](/android-internet-guide/)。
+> 🖥️ GPT-6 Astra 发布会一堆 benchmark 里，最可能直接改掉你工作方式的是 Computer Use：**AI 自己操作电脑**，看屏幕、动鼠标、敲键盘，把一件事从头干到尾。这篇是 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)的姊妹篇——主文讲模型本身（能力、争议、价格），这篇只展开讲 Computer Use：能干什么、强在哪、国内怎么上手。<!-- more -->网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/)、[Mac 网络教程](/mac-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓翻墙教程](/android-internet-guide/)。
 
 ## 先说结论
 

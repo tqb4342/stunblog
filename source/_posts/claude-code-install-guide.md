@@ -13,6 +13,7 @@ related:
   - slug: codex-install-guide
     text: Codex 安装使用指南：ChatGPT Plus 的 AI 编程工具
   - slug: ai-tools-network-guide
+  - slug: mac-internet-guide
     text: AI 工具网络配置：节点挑选与账号环境
   - slug: gpt-6-astra
     text: GPT-6 Astra 国内使用指南

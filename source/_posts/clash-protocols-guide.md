@@ -189,7 +189,7 @@ proxies:
 
 ## 按场景选：四条路线
 
-**纯新手**：什么都不用选。机场默认配置就是 Trojan 或 VLESS，电脑装 [Clash Verge Rev](/windows-internet-guide/)，手机看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)，导入订阅就能用。
+**纯新手**：什么都不用选。机场默认配置就是 Trojan 或 VLESS，电脑装 [Clash Verge Rev](/windows-internet-guide/)（Mac 看 [Mac 教程](/mac-internet-guide/)），手机看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)，导入订阅就能用。
 
 **怕封锁的**：认准 Reality 节点。机场节点列表里名字带 Reality / Vision 的就是，优先选它。没有的话 Trojan 和 VLESS+TLS 也够日常用。
 

@@ -48,7 +48,7 @@ faq:
 - **找不到就换**：每个机器人的收录池不同，一个搜不到立刻换另一个，平时备 2-3 个
 - **找群两条路**：点「菜单 → 群组导航」按分类挑；或者搜关键词后点「群组」筛选
 - **加多了会乱**：设置 → 文件夹，把机器人、群组、频道各建一个文件夹
-- **网络没通**：Telegram 在国内被墙，先按 [Windows](/windows-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 教程把网络配好
+- **网络没通**：Telegram 在国内被墙，先按 [Windows](/windows-internet-guide/)、[Mac](/mac-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 教程把网络配好
 
 ## 先搞懂：搜索机器人是怎么搜到东西的
 
@@ -208,4 +208,4 @@ https://t.me/jisou?start=a_8522386636
 
 Telegram 的内容全在群组和频道里，而找到它们的钥匙是搜索机器人。记住三件事就够：**发关键词、点筛选按钮、搜不到就换一个**。不知道搜什么就用「群组导航」按分类挑，知道自己要什么就直接搜。
 
-没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步，注册卡在验证码的也在那篇；嫌注册麻烦或需要多个账号的，可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号。搜资源是为了用 AI 工具的，模型怎么选看 [AI 工具总览](/ai-tools-guide/)，102 个工具的完整目录在 [AI 工具箱](/ai-tools/)。
+没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步，注册卡在验证码的也在那篇；嫌注册麻烦或需要多个账号的，可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号。搜资源是为了用 AI 工具的，模型怎么选看 [AI 工具总览](/ai-tools-guide/)，104 个工具的完整目录在 [AI 工具箱](/ai-tools/)。

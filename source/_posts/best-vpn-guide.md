@@ -5,7 +5,7 @@ updated: 2026-11-12 20:30:00
 categories: 冲浪实践
 tags: [翻墙VPN, VPN推荐, 科学上网, 机场, 一枝红杏, Clash]
 keywords: 翻墙VPN,VPN推荐2026,翻墙梯子,科学上网,VPN怎么选,免费VPN,一枝红杏,机场推荐,翻墙软件,梯子推荐,安卓翻墙,iOS翻墙,Windows翻墙,VPN和机场的区别,机场订阅
-description: 2026 年翻墙 VPN 怎么选？稳定性、节点数量、协议三条选型标准逐一讲透，免费 VPN 为什么一律不碰，Windows、安卓、iPhone 三平台客户端怎么下载安装。一枝红杏六七年使用经验，全平台配置教程一站导航。
+description: 2026 年翻墙 VPN 怎么选？稳定性、节点数量、协议三条选型标准逐一讲透，免费 VPN 为什么一律不碰，Windows、Mac、安卓、iPhone 四平台客户端怎么下载安装。一枝红杏六七年使用经验，全平台配置教程一站导航。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-bestvpn.webp]
 related:
   - slug: science-internet-guide
@@ -33,7 +33,7 @@ faq:
     a: "主流途径：机场订阅（SS/SSR/V2Ray 系，主力 Trojan / VLESS+Reality 协议）、传统 VPN 服务、Tor。机场订阅抗封锁强、节点多，适合国内环境主力用；传统海外 VPN 协议在国内持续失效；Tor 匿名性好但速度慢，日常翻墙没必要。"
 ---
 
-> 🧭 市面上的翻墙服务琳琅满目，挑错梯子的代价不是钱，是每天掉线重连的折磨。这篇把 2026 年的选型逻辑讲透：三条硬标准、免费 VPN 为什么一律不碰、三平台客户端怎么选——每一条都配了站内完整教程。已经确定用哪个工具、只差配置的，直接跳「三平台安装」。
+> 🧭 市面上的翻墙服务琳琅满目，挑错梯子的代价不是钱，是每天掉线重连的折磨。这篇把 2026 年的选型逻辑讲透：三条硬标准、免费 VPN 为什么一律不碰、四平台客户端怎么选——每一条都配了站内完整教程。已经确定用哪个工具、只差配置的，直接跳「四平台安装」。
 
 <!-- more -->
 
@@ -98,15 +98,17 @@ VPN（虚拟私人网络）的原理一句话讲完：把你的流量加密后�
 
 选它的核心逻辑就一条：**六七年没跑路**。翻墙服务最大的风险不是不够快，是某天早上官网突然打不开，钱和节点一起消失。
 
-## 三平台安装
+## 四平台安装
 
-选定服务之后，配置环节按设备走，站内三篇教程都带完整截图：
+选定服务之后，配置环节按设备走，站内四篇教程都带完整截图：
 
 **Windows 电脑**：客户端用 Clash Verge Rev（别再用停更的 Clash for Windows），注册、导入订阅、选节点全流程看 [Windows 翻墙教程](/windows-internet-guide/)，照着点半小时跑通。
 
 **安卓手机**：推荐 ClashA 或其他 Clash Meta 系客户端，免费、设置项干净，配置方法看 [安卓翻墙教程](/android-internet-guide/)，从下载 APK 到一键连接全程配图。
 
 **iPhone**：注意，Spectre 这类客户端在国区 App Store **搜不到**，需要一个外区 Apple ID 才能下载（嫌注册麻烦可以买个现成的）。完整流程从外区 ID 到一键连接，看 [iPhone 教程](/iphone-open-internet/)。
+
+**Mac**：M 系列芯片装 Clash Verge Rev 的 macOS 版，配置逻辑和 Windows 版一致，但权限授权和系统代理这两步有差别。从下载安装到验证上线，看 [Mac 翻墙教程](/mac-internet-guide/)。
 
 ## FAQ
 

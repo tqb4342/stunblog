@@ -138,13 +138,13 @@ faq:
 | 平台 | 推荐客户端 | 站内教程 |
 | --- | --- | --- |
 | Windows | Clash Verge Rev（最活跃，内置 Mihomo 内核） | [Windows 翻墙教程](/windows-internet-guide/) |
-| Mac | Clash Verge Rev（与 Windows 同款，macOS 原生支持） | [Windows 翻墙教程](/windows-internet-guide/)（客户端同款，流程完全一致） |
+| Mac | Clash Verge Rev（Apple Silicon 选 ARM64 版） | [Mac 翻墙教程](/mac-internet-guide/) |
 | Android | ClashMetaForAndroid（CMFA） | [安卓翻墙教程](/android-internet-guide/) |
 | iOS | Spectre（基于 NetworkExtension） | [iPhone 翻墙教程](/iphone-open-internet/) |
 
 几个平台相关的注意点：
 
-- **Mac 用户**：客户端和 Windows 是同一个 Clash Verge Rev，官网下载 macOS 版，导入订阅的流程也一致，照 [Windows 教程](/windows-internet-guide/) 走就行。
+- **Mac 用户**：客户端和 Windows 同是 Clash Verge Rev，但 Mac 要先确认芯片型号（Apple Silicon / Intel 装错会白屏）、过 Gatekeeper 放行、终端还要单独配代理——照 [Mac 翻墙教程](/mac-internet-guide/) 走更对症。
 - **iOS 用户**：App Store 下载这类客户端常需要美区 Apple ID，没买过的话先过 [美区 Apple ID 购买教程](/apple-id-buy-guide/)，这是 iPhone 上车的前置条件；装好后节点的选法、苹果生态的通用设置，看 [iPhone 翻墙教程](/iphone-open-internet/)。
 - **Clash 和 Mihomo 的关系**：原版 Clash 2023 年停更后，社区分支 Mihomo（原 Clash Meta）是事实继任者，现在主流客户端底层都是 Mihomo 内核——知道这层关系就行，不影响使用。
 

@@ -33,7 +33,7 @@ faq:
     a: "OpenAI 没给明确时间表，发布时倒是预告过「更大的要端上来」。镜像和合租版的 Astra 强度已经挂上了，不需要等。"
 ---
 
-> 🤖 OpenAI 发布会上 Brockman 直接说了句「Welcome to the AGI era」——营销话术还是真有干货？这篇写给**想第一时间用上 GPT-6 Astra 的国内用户**：它到底强在哪、争议是什么、国内怎么上车，一篇文章讲透。<!-- more -->网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/) 或 [iPhone 网络教程](/iphone-open-internet/)、[安卓翻墙教程](/android-internet-guide/)；只想知道怎么买，直接跳「国内怎么上车」。
+> 🤖 OpenAI 发布会上 Brockman 直接说了句「Welcome to the AGI era」——营销话术还是真有干货？这篇写给**想第一时间用上 GPT-6 Astra 的国内用户**：它到底强在哪、争议是什么、国内怎么上车，一篇文章讲透。<!-- more -->网络还没解决的，先看 [Windows 网络教程](/windows-internet-guide/)、[Mac 网络教程](/mac-internet-guide/) 或 [iPhone 网络教程](/iphone-open-internet/)、[安卓翻墙教程](/android-internet-guide/)；只想知道怎么买，直接跳「国内怎么上车」。
 
 ## 30 秒速答
 
@@ -126,7 +126,7 @@ Astra 是 OpenAI **第一个跨过 Preparedness Framework「关键级」网络�
 
 不管模型多强，国内用户的两道门槛是**节点**和**账号**。
 
-节点的事分两步。第一步把网通了：电脑端看 [Windows 网络教程](/windows-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；还没买订阅的，个人用推荐[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，99 元/年入门版每月 100G 流量，刷 ChatGPT 够用。
+节点的事分两步。第一步把网通了：电脑端看 [Windows 网络教程](/windows-internet-guide/) 或 [Mac 网络教程](/mac-internet-guide/)，手机端看 [安卓](/android-internet-guide/) 或 [iPhone 教程](/iphone-open-internet/)；还没买订阅的，个人用推荐[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，99 元/年入门版每月 100G 流量，刷 ChatGPT 够用。
 
 第二步是挑对节点：不是所有节点都能过 ChatGPT 的风控，怎么挑、怎么测，之前在 [AI 工具网络配置](/ai-tools-network-guide/) 里详细写过，这里不展开——本文只讲账号。
 

@@ -143,4 +143,4 @@ related:
 - 机场还没选的，[翻墙 VPN 推荐与避坑](/best-vpn-guide/)从挑选标准到全平台安装一条龙
 - 想看一家机场从注册到跑通全流程的，[快狸机场 Windows 教程](/windows-kuaili-guide/)逐步截图
 - 协议层想搞明白的，[Clash 协议对比](/clash-protocols-guide/)把 VMess 到 Reality 挨个拆了
-- 纯新手从零起步，[Windows](/windows-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 三篇按平台照做就行
+- 纯新手从零起步，[Windows](/windows-internet-guide/)、[Mac](/mac-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 四篇按平台照做就行

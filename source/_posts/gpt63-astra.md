@@ -36,7 +36,7 @@ related:
     text: Codex 安装使用指南：ChatGPT Plus 的 AI 编程工具
 ---
 
-> 🚀 OpenAI 在成立 11 周年当天放出 **GPT-6.3 Astra**：Terminal-Bench 4.1 编程跑分 67.3% 登顶，同一套任务的花销只有 Claude Fable 5.2 的十分之一，Plus/Pro/Business 额度直接翻 3 倍，API 单价一分没涨还提速 25%。这是 [GPT-6.2 Astra/Sol 解读](/gpt-62-astra-sol/)的续篇——上代讲「降价 20% 却编程踏步」，这篇讲「24 天后它把口碑扳回来了，以及代价是什么」。<!-- more -->还没解决网络的，先看 [Windows 网络教程](/windows-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓网络配置教程](/android-internet-guide/)。
+> 🚀 OpenAI 在成立 11 周年当天放出 **GPT-6.3 Astra**：Terminal-Bench 4.1 编程跑分 67.3% 登顶，同一套任务的花销只有 Claude Fable 5.2 的十分之一，Plus/Pro/Business 额度直接翻 3 倍，API 单价一分没涨还提速 25%。这是 [GPT-6.2 Astra/Sol 解读](/gpt-62-astra-sol/)的续篇——上代讲「降价 20% 却编程踏步」，这篇讲「24 天后它把口碑扳回来了，以及代价是什么」。<!-- more -->还没解决网络的，先看 [Windows 网络教程](/windows-internet-guide/)、[Mac 网络教程](/mac-internet-guide/)、[iPhone 网络教程](/iphone-open-internet/) 或 [安卓网络配置教程](/android-internet-guide/)。
 
 ## 30 秒速答
 
