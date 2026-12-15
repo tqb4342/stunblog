@@ -11,6 +11,8 @@ photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aiimage.webp]
 related:
   - slug: ai-tools-guide
     text: AI 工具哪个好用（2026）：ChatGPT、Gemini、Kimi 实测对比与选型
+  - slug: ai-video-tools-guide
+    text: AI 视频生成工具怎么选（2026）：可灵、即梦、海螺、通义万相成本与规格对比
   - slug: chatgpt-vpn-guide
     text: ChatGPT 国内使用教程（2026）：访问、邮箱注册到上手全流程
   - slug: ai-llm-buy-guide
@@ -36,7 +38,7 @@ faq:
     a: "能。即梦、豆包、可灵全是云端出图，浏览器打开就能用。只有本地部署才吃显卡，普通用户不用碰。"
 ---
 
-> 📚 本文是本站 **「AI 工具」系列的画图篇**，只解决一个问题：**AI 画图，用哪个**。对话助手怎么选看 [AI 工具实测对比](/ai-tools-guide/)；想用海外工具，要过的网络和账号两道坎，第五节给了现成路径；更全的工具清单在 [AI 工具箱导航](/ai-tools/)。
+> 📚 本文是本站 **「AI 工具」系列的画图篇**，只解决一个问题：**AI 画图，用哪个**。视频怎么选看 [AI 视频生成工具怎么选](/ai-video-tools-guide/)；对话助手怎么选看 [AI 工具实测对比](/ai-tools-guide/)；想用海外工具，要过的网络和账号两道坎，第五节给了现成路径；更全的工具清单在 [AI 工具箱导航](/ai-tools/)。
 
 <!-- more -->
 

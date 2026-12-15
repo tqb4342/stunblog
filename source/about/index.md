@@ -1,23 +1,17 @@
 ---
-title: 关于本站与作者
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 19 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 12 篇，另维护 104 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+title: 关于本站
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 12 篇，另维护 104 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>43</b><span>篇长文</span></div>
+  <div class="stat"><b>44</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>104</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
 </div>
-
-## 我是谁
-
-我是一个开发者，Windows 和 Mac 都是日常干活的机器。这个站里的东西没有一样是看参数表写出来的：机场是自己掏钱续了很多年的，AI 订阅是真的拿来写代码跑任务，账号、合租、各种客户端是一个个注册、买过、踩过坑才落笔的。
-
-所以你在这里看不到「十大神器」式的通稿，也看不到我没付过钱的东西。推荐只有一个标准——我自己还在用。
 
 ## 这里写什么
 
@@ -37,7 +31,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">AI 工具实测</span>
-    <span class="lane-badge">19 篇</span>
+    <span class="lane-badge">20 篇</span>
   </div>
   <p class="lane-desc">Claude、Codex、Gemini、Cursor 这些工具，我是真的拿来干活的：写代码、跑长任务、横向对比，用过一段时间之后才告诉你它值不值、适合谁。</p>
   <p class="lane-links">
@@ -132,9 +126,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "关于本站与作者",
+  "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：43 篇长文与 104 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：44 篇长文与 104 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {
@@ -145,3 +139,4 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   }
 }
 </script>
+
