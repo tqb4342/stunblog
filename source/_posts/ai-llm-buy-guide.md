@@ -1,16 +1,16 @@
 ---
-title: ChatGPT/Claude/Gemini/Grok 怎么买便宜（2026）：AI 大模型合租充值教程与 9 折优惠码
+title: AI 大模型合租总览（2026）：Claude、Gemini、Grok 怎么买便宜，附 9 折优惠码
 date: 2026-11-25 11:00:00
-updated: 2026-11-25 11:00:00
+updated: 2026-12-16 20:40:00
 categories: 冲浪装备
 tags: [ChatGPT, Claude, Gemini, Grok, AI合租, 环球巴士]
-keywords: chatgpt plus 合租,chatgpt怎么买,chatgpt plus怎么买,chatgpt充值,claude充值,claude pro 购买,gemini代充,grok购买,ai账号合租,ai大模型合租,chatgpt镜像,chatgpt plus多少钱,ai合租平台,环球巴士,chatgpt优惠码,ai大模型购买教程,chatgpt拼车,ai模型订阅
-description: ChatGPT Plus、Claude、Gemini、Grok 官方都要 $20/月上下，还得有外币信用卡。本文是 AI 大模型合租充值教程：合租、独享、镜像、代充四种方案怎么选，环球巴士价格（ChatGPT 镜像 28.88 元/月起、Plus 合租 69.88 元/月）与 Tanqingbo 9 折优惠码，以及镜像站和官方账号的区别、合租会不会封号等避坑点。
+keywords: chatgpt怎么买,chatgpt充值,claude充值,claude pro 购买,gemini代充,grok购买,ai账号合租,ai大模型合租,chatgpt镜像,ai合租平台,环球巴士,chatgpt优惠码,ai大模型购买教程,ai模型订阅,claude账号,gemini会员
+description: Claude Pro、Gemini、Grok、Perplexity 这些海外 AI 订阅官方都要 $20/月上下，还得有外币信用卡。本文是 AI 大模型合租总览：合租、独享、镜像、代充四种方案怎么选，环球巴士各模型当前价格（官网 2026-12-16 核对）与 Tanqingbo 9 折优惠码，以及镜像站和官方账号的区别、合租会不会封号等避坑点。ChatGPT Plus 单品的买法看专项篇。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-llmbuy.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-llmbuy.webp]
 faq:
   - q: "环球巴士可靠吗？"
-    a: "2019 年成立，有 ICP 备案和公司主体，累计用户 10 万+，账号出问题有「翻车必赔」承诺，合租平台里算头部老牌。平台背景的详细展开见本站的奈飞合租教程。"
+    a: "2019 年成立，有 ICP 备案和公司主体（杭州十全信息科技有限公司），累计用户 10 万+，账号出问题有「翻车必赔」承诺，合租平台里算头部老牌。平台背景的详细展开见本站的奈飞合租教程。"
   - q: "合租账号会封号吗？"
     a: "有风险但概率低。平台运营多年有成熟的养号经验，出问题会换号或退款；完全不能接受风险的，选独享或给自己的账号代充。"
   - q: "优惠码能用几次？"
@@ -19,11 +19,11 @@ faq:
     a: "镜像站无需翻墙、无需注册、价格更低，适合轻度用户；但对话记录不绑定你的账号，重度用户建议正经买账号。"
   - q: "买 ChatGPT Plus 还是 Claude？"
     a: "写代码、写长文选 Claude；通用场景、做 PPT、数据分析选 ChatGPT。预算紧先 ChatGPT，预算够就都要。"
-  - q: "GPT-6.2 发布后，合租镜像版能用到吗？"
-    a: "能。镜像和合租版的模型强度跟随官方同步挂上，OpenAI 2026 年 11 月发布 GPT-6.2 Astra 并降价 20% 后，合租/镜像渠道同样跟进，不需要等官方节奏。"
+  - q: "GPT-6.3 发布后，合租镜像版能用到吗？"
+    a: "能。镜像和合租版的模型强度跟随官方同步挂上，OpenAI 2026 年 12 月发布 GPT-6.3 Astra 后，合租/镜像渠道同样跟进，不需要等官方节奏。"
 related:
-  - slug: gpt-62-astra-sol
-    text: GPT-6.2 Astra/Sol 发布解读：降价 20%、ARC-AGI-3 首个满分
+  - slug: chatgpt-plus-share
+    text: ChatGPT Plus 合租怎么买（2026）：69.88 元拼车、额度限制与避坑
   - slug: netflix-guide
     text: 奈飞怎么看（2026）：注册教程与 16 元合租
   - slug: claude-code-install-guide
@@ -32,12 +32,19 @@ related:
     text: 爆米花合租实测：五平台全家桶怎么买最划算
 ---
 
-> 💳 想用 ChatGPT Plus、Claude Pro 这些海外 AI 订阅，拦在你面前的是两道墙：**价格**（官方 $20/月上下，折合 145 元+）和**支付**（要外币信用卡）。这篇直接讲「怎么买便宜」：合租、独享、镜像、代充四种方案一次讲清，[环球巴士](http://cn.goingbus.com/?s=wX0haoloon) ChatGPT 镜像 **28.88 元/月起**、Plus 合租 69.88 元/月，支付宝直付，优惠码 `Tanqingbo` 首单再打 9 折。<!-- more -->想先搞清楚各家模型能力差别、该选哪个的，看 [AI 工具箱导航](/ai-tools/)；最新旗舰 [GPT-6.2 Astra 的发布解读](/gpt-62-astra-sol/)也在这。
+> 💳 想用 Claude Pro、Gemini、Grok 这些海外 AI 订阅，拦在你面前的是两道墙：**价格**（官方 $20/月上下，折合 145 元+）和**支付**（要外币信用卡）。这篇是总览：合租、独享、镜像、代充四种方案一次讲清，[环球巴士](http://cn.goingbus.com/?s=wX0haoloon)支付宝直付，优惠码 `Tanqingbo` 首单再打 9 折。**只买 ChatGPT Plus 的，看专项篇 [ChatGPT Plus 合租怎么买](/chatgpt-plus-share/)**，那篇把拼车的价格、三条硬限制和 Codex 能不能用讲得更细。
+
+<!-- more -->
+
+先说清楚这篇的定位：它是**多模型的总览**，帮你搞清楚「合租、独享、镜像、代充这四种方式到底差在哪」。如果你已经决定只买 ChatGPT Plus，直接跳到 [ChatGPT Plus 合租专项篇](/chatgpt-plus-share/)，那篇更细，还讲了拼车用不了 Codex 这个关键限制。
+
+各家模型能力差别、该选哪个的，看 [AI 工具箱导航](/ai-tools/)；最新旗舰 [GPT-6.3 Astra 的发布解读](/gpt63-astra/)也在这。
 
 ## 30 秒速答
 
 - **轻度用 AI**（一周用不了几次）→ 合租或镜像站，够用且便宜
 - **重度依赖**（天天写代码、写长文）→ 独享账号或代充自己的号
+- **只买 ChatGPT Plus** → 看 [ChatGPT Plus 合租专项篇](/chatgpt-plus-share/)，拼车用不了 Codex 这条要先知道
 - **优惠码**：`Tanqingbo`，新用户首单 9 折
 - **入口**：[环球巴士官网](http://cn.goingbus.com/?s=wX0haoloon)
 
@@ -79,19 +86,17 @@ related:
 
 | 模型 | 环球巴士提供的形式 | 参考价 | 适合谁 |
 | --- | --- | --- | --- |
-| ChatGPT | 合租拼车 / 独享 / Plus 充值 / 镜像站 / 借个号 | 18.88–988.88 元 | 全类型用户 |
-| ChatGPT 镜像版 | 免注册镜像 | 28.88 元/月 | 轻度用户 |
-| Gemini | 独享成品号 / 代充值 | 59.88 元/月 | Google 全家桶党 |
+| ChatGPT Plus | 拼车合租 / 充值 / 镜像 / 借个号 | 18.88–988.88 元 | 全类型用户，详见专项篇 |
+| Claude | 成品账号 / 代过 KYC | 29.88 元/个、198.88 元/次 | 写代码、写长文 |
+| Gemini | 会员充值 | 228.88 元/月 | Google 全家桶党 |
 | Grok | 镜像站 / 代充值 | 39.88–149.44 元/月 | X（推特）重度用户 |
-| Claude | 充值服务 | 238.88 元/月 | 写代码、写长文 |
 | Poe | 充值服务 | 68.88 元/月 | 多模型切换党 |
 | Suno | 独享成品号 | 138.88 元/月 | AI 音乐创作 |
 | Perplexity | 充值服务 | 88.88 元/月 | AI 搜索党 |
-| UniverSal Node | 额度兑换 | 参考官网 | 开发者 / API 向 |
 | SEOGPT | 搜索引擎+GPT 内容生成 | 88.88 元/月 | 站长 / SEO 从业者 |
 | Adobe | 摄影计划（Ps、Lr 可用） | 参考官网 | 设计修图 |
 
-> 参考价来自环球巴士官网（2026 年 8 月核对），实际以下单页实时为准。
+> 参考价来自环球巴士官网（2026 年 12 月 16 日核对），实际以下单页实时为准。Claude 的「充值服务」已不在官网商品列表里，现在卖的是成品账号和 KYC 代过；Gemini 也从 59.88 元调到了 228.88 元——网上很多旧文章的价格都已经过期了。
 
 ## 四种购买方式怎么选
 
@@ -108,44 +113,35 @@ related:
 
 ## 分模型细讲
 
-### ChatGPT：选择最多
+### ChatGPT：选择最多，细节看专项篇
 
-环球巴士在 ChatGPT 上做得最全，一共有六七种选择：
+ChatGPT 是环球巴士做得最全的一块，一共有六七种买法：拼车 69.88 元/月、镜像版 28.88 元/月、Plus 充值 218.88 元/月、借个号 18.88 元/个、Go 78.88 元/月、GPT Pro 988.88 元/月。
 
-- **ChatGPT（借个号/成品号）**：18.88 元/个，按号使用，最灵活
-- **ChatGPT 镜像版**：28.88 元/月，无需翻墙、无需注册，打开就能用
-- **ChatGPT Plus 合租**：69.88 元/月，多人共享一个 Plus 账号
-- **ChatGPT Plus 独享 / 充值**：218.88 元/月起，独享是完全自己用一个号，充值是给你已有的号续费
-- **ChatGPT Go**：78.88 元/月
-- **GPT Pro 订阅**：988.88 元/月，跑超重任务才需要，一般人用不上
+具体怎么选、拼车有哪三条硬限制（**不支持 Codex**、限一个设备、不能开二次验证）、什么情况根本不用买，都写在 [ChatGPT Plus 合租怎么买](/chatgpt-plus-share/) 里，这边不重复。
 
-合租的代价是使用频次共享——高峰期别人用得猛，你可能排队。所以使用越频繁，越适合独享或人少的车。镜像站适合轻度用户，够用，但数据不沉淀在你自己的账号里。
-
-模型强度不用担心滞后：2026 年 9 月的 GPT-6 Astra、11 月降价 20% 的 [GPT-6.2 Astra](/gpt-62-astra-sol/)，镜像和合租渠道都是同步挂上的。想自己注册官方账号的，网络和支付两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)讲得最细；把 Codex 装进 Trae 里用起来的安装流程，看 [Codex 安装使用教程](/codex-install-guide/)。
+模型强度不用担心滞后：2026 年 9 月的 GPT-6 Astra、11 月降价 20% 的 GPT-6.2 Astra、12 月的 [GPT-6.3 Astra](/gpt63-astra/)，镜像和合租渠道都是同步挂上的。想自己注册官方账号的，网络和支付两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)讲得最细；把 Codex 装进 Trae 里用起来的安装流程，看 [Codex 安装使用教程](/codex-install-guide/)。
 
 ### Claude：写代码的看这里
 
-Claude Pro 官方同样 $20/月。环球巴士的充值服务是 238.88 元/月——比官价折算（约 145 元）还贵一截，多出来的钱买的是「支付宝直付、不用折腾外币卡和付款被拒」的省心，充值版图的就是个方便。真在意这几十块差价的，官方路线的网络和支付两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)里的方法同样适用于 Claude。
+Claude Pro 官方 $20/月。环球巴士现在卖两种：成品账号 29.88 元/个、KYC 代过 198.88 元/次（官网 2026-12-16 核对；此前挂的「充值服务 238.88 元/月」已经不在商品列表里）。
 
 Claude 强在哪、Pro 档位够不够用，我在 [Claude Opus 5.5 使用指南](/claude-opus-55-guide/)里拿真实任务跑过一轮；用 Claude 写代码的，强烈建议配合 [Claude Code 安装配置教程](/claude-code-install-guide/)一起看，终端里跑 Claude 才是它真正的打开方式。
 
 ### Gemini / Grok / Poe
 
-Gemini 独享/代充值 59.88 元/月，适合 Google 生态用户；Grok 镜像版 39.88 元/月、代充 149.44 元/月，X 重度用户选这个；Poe 充值 68.88 元/月，一个账号切换多个模型，适合「都想试试但不想每个都买」的人。
+Gemini 会员充值 228.88 元/月，适合 Google 生态用户；Grok 镜像版 39.88 元/月、代充 149.44 元/月，X 重度用户选这个；Poe 充值 68.88 元/月，一个账号切换多个模型，适合「都想试试但不想每个都买」的人。
 
 ![各模型合租充值价格页](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/image-20260829184555426.png)
 
 ### 其他值得一试
 
-Suno（AI 音乐，138.88 元/月）、SEOGPT（搜索+GPT 内容生成，88.88 元/月）、Perplexity（AI 搜索，88.88 元/月）、UniverSal Node（额度兑换，开发者向）、Adobe 摄影计划（Ps、Lr 可用，参考官网）。这几个受众偏窄，有对应需求再看。
+Suno（AI 音乐，138.88 元/月）、SEOGPT（搜索+GPT 内容生成，88.88 元/月）、Perplexity（AI 搜索，88.88 元/月）、Adobe 摄影计划（Ps、Lr 可用，参考官网）。这几个受众偏窄，有对应需求再看。
 
 ## 价格与优惠码
 
-以 ChatGPT Plus 合租为例：官方 $20/月（约 145 元），合租 69.88 元/月，比官方便宜一半多；ChatGPT 镜像版 28.88 元/月，不到官方价的五分之一。其他模型价格以官网实时为准。
+新用户首单 9 折优惠码：`Tanqingbo`，下单时填。优惠码只能用一次，所以建议首单就上长周期套餐，把这一次折扣的价值最大化。
 
-![ChatGPT Plus 合租价格对比](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/image-20260829184834657.png)
-
-新用户首单 9 折优惠码：`Tanqingbo`。优惠码只能用一次，所以建议首单就上年付套餐，把这一次折扣的价值最大化。
+各模型的实时价格在上面的表里（官网 2026-12-16 核对）。ChatGPT Plus 拼车 69.88 元/月折后 62.89 元，是最多人买的一档；镜像版 28.88 元/月是门槛最低的一档。其他以官网实时为准。
 
 ## 购买流程（5 步）
 
@@ -187,3 +183,6 @@ Suno（AI 音乐，138.88 元/月）、SEOGPT（搜索+GPT 内容生成，88.88 
 
 **Q：买 ChatGPT Plus 还是 Claude？**
 写代码、写长文选 Claude；通用场景、做 PPT、数据分析选 ChatGPT。预算够就都要，预算紧先 ChatGPT。我自己的组合是 Claude 写代码、ChatGPT 干杂活，大半年用下来没让我失望过。
+
+**Q：GPT-6.3 发布后，合租镜像版能用到吗？**
+能。镜像和合租版的模型强度跟随官方同步挂上，OpenAI 2026 年 12 月发布 GPT-6.3 Astra 后，合租/镜像渠道同样跟进，不需要等官方节奏。

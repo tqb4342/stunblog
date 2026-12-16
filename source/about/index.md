@@ -1,15 +1,15 @@
 ---
 title: 关于本站
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 12 篇，另维护 104 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 13 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>44</b><span>篇长文</span></div>
+  <div class="stat"><b>45</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
-  <div class="stat"><b>104</b><span>工具导航</span></div>
+  <div class="stat"><b>107</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
 </div>
 
@@ -20,9 +20,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card lane-wide">
   <div class="lane-head">
     <span class="lane-name">AI 工具箱导航</span>
-    <span class="lane-badge lane-badge-outline">104 个工具</span>
+    <span class="lane-badge lane-badge-outline">107 个工具</span>
   </div>
-  <p class="lane-desc">按使用场景分好类的工具导航，其中 11 个附了我的实测结论，省你自己一个个试的时间。</p>
+  <p class="lane-desc">按使用场景分好类的工具导航，其中 14 个附了我的实测结论，省你自己一个个试的时间。</p>
   <p class="lane-links"><a href="/ai-tools/">进工具箱 →</a></p>
 </div>
 
@@ -61,7 +61,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">冲浪装备</span>
-    <span class="lane-badge">12 篇</span>
+    <span class="lane-badge">13 篇</span>
   </div>
   <p class="lane-desc">网络通了之后的事：Telegram 注册、找群找资源，谷歌账号注册、美区 Apple ID、TikTok 国内使用、海外视频平台盘点、流媒体合租、AI 大模型合租充值这类「装备」怎么用、怎么买不踩坑。</p>
   <p class="lane-links">
@@ -128,7 +128,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   "@type": "AboutPage",
   "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：44 篇长文与 104 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：45 篇长文与 107 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {

@@ -1,7 +1,7 @@
 ---
 title: ChatGPT 国内使用教程（2026）：访问、邮箱注册到上手全流程
 date: 2026-11-09 21:30:00
-updated: 2026-11-09 21:30:00
+updated: 2026-12-16 20:30:00
 categories: AI工具
 tags: [ChatGPT, AI工具, 注册教程]
 keywords: ChatGPT国内使用,ChatGPT怎么用,ChatGPT使用教程,ChatGPT国内注册,ChatGPT翻墙,ChatGPT注册不了,ChatGPT用不了,ChatGPT邮箱注册,ChatGPT是什么,怎么用ChatGPT,ChatGPT中文,ChatGPT官网,chatgpt怎么注册
@@ -42,7 +42,7 @@ ChatGPT 是 OpenAI 开发的一款大型语言模型聊天机器人，于 2022 �
 ### ChatGPT 的版本
 
 - **ChatGPT 免费版**：可以免费使用基础功能，运行的是当前旗舰系列的轻量模型，日常问答、写作、翻译完全够用；不登录也能在官网直接体验，只是次数有限。
-- **ChatGPT Plus 版**：月费 20 美元，提供更强的推理模型、更快的响应时间以及优先体验新功能的机会，还包含图片生成、深度研究、以及 [Codex 这类 AI 编程工具的使用权](/codex-install-guide/)——写代码的话 Plus 的性价比主要就在这。Plus 会员正在陆续解锁最新旗舰 GPT-6 Astra，能力解读和国内上车方式看 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)。
+- **ChatGPT Plus 版**：月费 20 美元，提供更强的推理模型、更快的响应时间以及优先体验新功能的机会，还包含图片生成、深度研究、以及 [Codex 这类 AI 编程工具的使用权](/codex-install-guide/)——写代码的话 Plus 的性价比主要就在这。国内怎么开通 Plus（合租、代充怎么选）看 [ChatGPT Plus 合租怎么买](/chatgpt-plus-share/)。Plus 会员正在陆续解锁最新旗舰 GPT-6 Astra，能力解读和国内上车方式看 [GPT-6 Astra 国内使用指南](/gpt-6-astra/)。
 - **ChatGPT 企业版**：面向企业的 ChatGPT Enterprise，提供比基本版本更多的安全增强和管理控制选项，定价需联系 OpenAI 销售团队了解。
 
 ### ChatGPT 的服务限制
@@ -58,7 +58,7 @@ ChatGPT 是 OpenAI 开发的一款大型语言模型聊天机器人，于 2022 �
 - **网络限制**：ChatGPT 官网需要翻墙才能访问，国内直接访问会受到限制。
 - **政策限制**：由于 ChatGPT 服务尚未向包括中国在内的部分国家开放，以中国 IP 地址注册会被拒绝。
 - **VPN 限制**：即使翻墙访问，有些流量会被 ChatGPT 识别，照样拒绝服务。
-- **支付方式**：付费版仅支持国外信用卡或 PayPal 等支付方式，国内支付手段有限——嫌办外币卡麻烦的，合租/镜像/代充怎么选，看 [AI 大模型合租充值教程](/ai-llm-buy-guide/)。
+- **支付方式**：付费版仅支持国外信用卡或 PayPal 等支付方式，国内支付手段有限——嫌办外币卡麻烦的，只买 ChatGPT Plus 看本站的 [ChatGPT Plus 合租怎么买](/chatgpt-plus-share/)，Claude、Gemini 等其他模型看 [AI 大模型合租总览](/ai-llm-buy-guide/)。
 - **手机验证**：最早注册需要境外手机号收验证码，但从 2023 年底开始，注册普通 ChatGPT 已经不需要手机号验证了。
 
 这些门槛看着多，实际卡住人的就两道：网络和邮箱。下面一步步解决。
