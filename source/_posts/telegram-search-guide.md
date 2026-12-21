@@ -11,6 +11,8 @@ photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-tg-search-howt
 related:
   - slug: telegram-search-bots-guide
     text: Telegram 搜索机器人 Top10：哪个最好用、怎么添加
+  - slug: telegram-channels-guide
+    text: Telegram 电报资源群怎么找：三条入口与分主题关键词表
   - slug: telegram-register-guide
     text: Telegram 注册教程：大陆收不到验证码怎么办、下载到加群全解
   - slug: best-vpn-guide
@@ -208,4 +210,4 @@ https://t.me/jisou?start=a_8522386636
 
 Telegram 的内容全在群组和频道里，而找到它们的钥匙是搜索机器人。记住三件事就够：**发关键词、点筛选按钮、搜不到就换一个**。不知道搜什么就用「群组导航」按分类挑，知道自己要什么就直接搜。
 
-没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步，注册卡在验证码的也在那篇；嫌注册麻烦或需要多个账号的，可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号。搜资源是为了用 AI 工具的，模型怎么选看 [AI 工具总览](/ai-tools-guide/)，104 个工具的完整目录在 [AI 工具箱](/ai-tools/)。
+没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步，注册卡在验证码的也在那篇；嫌注册麻烦或需要多个账号的，可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号。机器人之外的另外两条找群入口（导航站按分类逛、从好频道里顺藤摸瓜）和分主题关键词表，看 [电报资源群怎么找](/telegram-channels-guide/)。搜资源是为了用 AI 工具的，模型怎么选看 [AI 工具总览](/ai-tools-guide/)，104 个工具的完整目录在 [AI 工具箱](/ai-tools/)。

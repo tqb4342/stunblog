@@ -10,6 +10,8 @@ photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-telegram.webp]
 related:
   - slug: telegram-search-bots-guide
     text: Telegram 搜索机器人 Top10：哪个最好用、怎么添加
+  - slug: telegram-channels-guide
+    text: Telegram 电报资源群怎么找：三条入口与分主题关键词表
   - slug: apple-id-buy-guide
     text: 美区 Apple ID 购买教程：下单到防封
   - slug: best-vpn-guide
@@ -185,5 +187,7 @@ Telegram 中文叫「电报」，圈内戏称「纸飞机」，缩写 TG。俄�
 注册链路回顾：**网络 → 外区 Apple ID（仅 iOS）→ 验证码 → 四步注册 → 汉化 + 用户名 + 隐藏手机号**。三道准备里网络和账号是长期资产：网络配置教程在 [Windows 教程](/windows-internet-guide/)和[选型总览](/best-vpn-guide/)里，外区 Apple ID 的注册与购买看 [iPhone 教程](/iphone-open-internet/)和[美区 ID 购买指南](/apple-id-buy-guide/)——这些账号配好之后，下载其他海外 App 也是同一套思路。而网络和账号都就绪之后，比 Telegram 更高频的用途是海外 AI：有哪些值得上车的，翻 [AI 工具箱](/ai-tools/)，100+ 个工具按场景分好类，标「实测」的都配了完整教程。
 
 给零基础读者的默认路线：一枝红杏通网（99 元/年）→ 环球巴士买现成美区 ID → Hero-SMS 买号走注册——三个渠道本文都讲过，一路照着走就是最短路径。想全部自己动手不花钱的，对应教程也都在上面的链接里。
+
+注册完是个空壳，资源群得自己找：三条公开入口和分主题关键词表看 [电报资源群怎么找](/telegram-channels-guide/)。
 
 工具只解决连接问题，怎么用、聊什么，分寸自己拿捏：不碰敏感内容，Telegram 上的东西也别往微信搬。

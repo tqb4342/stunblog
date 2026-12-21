@@ -22,6 +22,8 @@ faq:
 related:
   - slug: telegram-search-guide
     text: Telegram 搜索教程：搜索机器人用法与找群技巧
+  - slug: telegram-channels-guide
+    text: Telegram 电报资源群怎么找：三条入口与分主题关键词表
   - slug: telegram-register-guide
     text: Telegram 注册教程：大陆收不到验证码怎么办、下载到加群全解
   - slug: best-vpn-guide
@@ -229,4 +231,4 @@ https://t.me/jisou
 
 Telegram 打开是空壳不是它的错——内容全在群组和频道里，而找到它们的钥匙就是搜索机器人。备 2-3 个（极搜打底 + 北极星去广告），把聊天列表分好组，这个「空壳」就开始有内容了。
 
-没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步；网络没通的，[Windows](/windows-internet-guide/)、[Mac](/mac-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 四平台教程都在；搜资源是为了看剧的话，直接上 [爆米花合租](/popcorn-guide/) 更省心——Netflix、Disney+ 五平台一次订阅全解锁，不用一个个搜。嫌注册麻烦或需要多个账号的，也可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号，到手即用。
+没装 Telegram 的从 [Telegram 注册教程](/telegram-register-guide/) 起步；网络没通的，[Windows](/windows-internet-guide/)、[Mac](/mac-internet-guide/)、[安卓](/android-internet-guide/)、[iPhone](/iphone-open-internet/) 四平台教程都在；不知道搜什么关键词、想按分类逛的，看 [电报资源群怎么找](/telegram-channels-guide/)。搜资源是为了看剧的话，直接上 [爆米花合租](/popcorn-guide/) 更省心——Netflix、Disney+ 五平台一次订阅全解锁，不用一个个搜。嫌注册麻烦或需要多个账号的，也可以在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon) 直接买现成的 Telegram 账号，到手即用。

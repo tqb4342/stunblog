@@ -1,13 +1,13 @@
 ---
 title: 关于本站
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 13 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 14 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>45</b><span>篇长文</span></div>
+  <div class="stat"><b>46</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>107</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
@@ -37,8 +37,8 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   <p class="lane-links">
     <a href="/deepseek-vision-guide/">DeepSeek 多模态实测</a>
     <a href="/chatgpt-vpn-guide/">ChatGPT 国内使用教程</a>
-    <a href="/codex-install-guide/">Codex 安装使用教程</a>
     <a href="/dsh-update-guide/">DeepSeek Harness 大更新</a>
+    <a href="/codex-install-guide/">Codex 安装使用教程</a>
   </p>
 </div>
 
@@ -50,24 +50,24 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   <p class="lane-desc">怎么更稳、更快地访问整个互联网：从入门选方案（VPN / 机场 / VPS）、新手上手五步，到 Windows / Mac / 安卓 / iPhone 四平台怎么配、挑协议、查黑话字典、连不上怎么排障，再到自建 VPS 的换 IP 成本、安全习惯与合规边界都写了。</p>
   <p class="lane-links">
     <a href="/best-vpn-guide/">VPN 选型总览</a>
-    <a href="/science-internet-guide/">科学上网入门总览</a>
     <a href="/windows-internet-guide/">Windows 科学上网教程</a>
-    <a href="/mac-internet-guide/">Mac 科学上网教程</a>
     <a href="/android-internet-guide/">安卓 ClashA 教程</a>
     <a href="/iphone-open-internet/">iPhone 一键连接教程</a>
+    <a href="/science-internet-guide/">科学上网入门总览</a>
+    <a href="/mac-internet-guide/">Mac 科学上网教程</a>
   </p>
 </div>
 
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">冲浪装备</span>
-    <span class="lane-badge">13 篇</span>
+    <span class="lane-badge">14 篇</span>
   </div>
   <p class="lane-desc">网络通了之后的事：Telegram 注册、找群找资源，谷歌账号注册、美区 Apple ID、TikTok 国内使用、海外视频平台盘点、流媒体合租、AI 大模型合租充值这类「装备」怎么用、怎么买不踩坑。</p>
   <p class="lane-links">
     <a href="/apple-id-buy-guide/">美区 Apple ID 购买</a>
-    <a href="/telegram-search-bots-guide/">Telegram 搜索机器人推荐</a>
     <a href="/video-websites/">国外视频网站盘点</a>
+    <a href="/telegram-search-bots-guide/">Telegram 搜索机器人推荐</a>
     <a href="/telegram-register-guide/">Telegram 注册教程</a>
     <a href="/accounts-google/">谷歌账号注册教程</a>
   </p>
@@ -128,7 +128,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   "@type": "AboutPage",
   "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：45 篇长文与 107 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：46 篇长文与 107 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {
