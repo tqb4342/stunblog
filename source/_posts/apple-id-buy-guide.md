@@ -18,6 +18,8 @@ related:
     text: 爆米花合租实测：五平台全家桶怎么买最划算
   - slug: tiktok-guide
     text: TikTok 国内使用教程：拔卡设置、下载注册与成品号购买
+  - slug: x-register-guide
+    text: X（推特）注册教程：邮箱注册五步与 +86 验证码排障
 ---
 
 > 📱 这篇写给**想用 iPhone 下载海外 App 的朋友**：Telegram、TikTok、ChatGPT、小火箭这些在国区 App Store 根本搜不到，解决办法不是换手机，是几块钱买个美区 Apple ID。在哪买、怎么切换登录、怎么防封，一次讲完。只想看结论的，直接跳「30 秒速答」。
@@ -119,4 +121,4 @@ App 装上只是第一步——TikTok 是特例，装完打开黑屏是常事，
 
 美区 Apple ID 是 iPhone 用户解锁海外应用的钥匙，几块钱买一个成品号是最省事的方案。记住两条铁律——**只登 App Store 不登 iCloud**、**下完就切回国区账号**——就能安安稳稳用下去。
 
-网络还没通、连 App Store 都切不出去的，先看 [Windows 翻墙教程](/windows-internet-guide/)把基础网络搞定，再回来研究下载什么——下载清单可以直接对着 [AI 工具箱](/ai-tools/) 挑。
+网络还没通、连 App Store 都切不出去的，先看 [Windows 翻墙教程](/windows-internet-guide/)把基础网络搞定，再回来研究下载什么——下载清单可以直接对着 [AI 工具箱](/ai-tools/) 挑。美区 ID 到手后常用来装 X、ChatGPT 这类中国区搜不到的应用，[X 注册教程](/x-register-guide/) 里有完整的邮箱注册流程。

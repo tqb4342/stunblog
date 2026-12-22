@@ -280,6 +280,6 @@ TikTok 在国内用不起来，多半不是网络的问题，是手机环境没�
 
 账号这部分，自己注册不花钱，买成品号省时间。想直接买现成的，TikTok 成品号、外区 Apple ID 和 Gmail 在 [环球巴士](http://cn.goingbus.com/?s=wX0haoloon)都能一次买齐，新用户首单优惠码 `Tanqingbo` 9 折，到手记得先做改密码、换绑邮箱、开两步验证这三件事。
 
-网络通了之后还想看点别的，接着看 [国外视频网站盘点](/video-websites/)；用 Telegram 的话，[Telegram 注册教程](/telegram-register-guide/) 同样把收不到验证码的解法写全了。
+网络通了之后还想看点别的，接着看 [国外视频网站盘点](/video-websites/)；用 Telegram 的话，[Telegram 注册教程](/telegram-register-guide/) 同样把收不到验证码的解法写全了。X（推特）的注册也是同一个套路——手机号那栏改用邮箱，+86 收不到验证码的排障在 [X 注册教程](/x-register-guide/)。
 
 说明：本文只做信息整理，TikTok 的检测规则会随时调整，以实际使用为准；账号交易不受 TikTok 官方支持，是否购买请自行判断。相关工具的使用请遵守所在地法律法规，本文不构成法律建议。
