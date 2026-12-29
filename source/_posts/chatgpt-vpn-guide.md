@@ -1,13 +1,15 @@
 ---
 title: ChatGPT 国内使用教程（2026）：访问、邮箱注册到上手全流程
 date: 2026-11-09 21:30:00
-updated: 2026-12-16 20:30:00
+updated: 2026-12-29 14:58:19
 categories: AI工具
 tags: [ChatGPT, AI工具, 注册教程]
 keywords: ChatGPT国内使用,ChatGPT怎么用,ChatGPT使用教程,ChatGPT国内注册,ChatGPT翻墙,ChatGPT注册不了,ChatGPT用不了,ChatGPT邮箱注册,ChatGPT是什么,怎么用ChatGPT,ChatGPT中文,ChatGPT官网,chatgpt怎么注册
 description: ChatGPT 在国内怎么用？本文从翻墙访问、海外邮箱准备、账号注册到实际使用讲透全流程：为什么直接打不开、哪些网络环境能注册成功、注册后怎么上手，附使用小技巧。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-chatgpt.webp]
 related:
+  - slug: chatgpt-bank-card
+    text: 国内银行卡怎么订阅 ChatGPT Plus？安卓和 iPhone 图文教程（2026）
   - slug: accounts-google
     text: 谷歌账号(Gmail)注册教程：收不到验证码三招解决
   - slug: windows-internet-guide
@@ -112,6 +114,8 @@ ChatGPT 的网站在国内无法打开，必须先翻墙，VPN / 机场这类科
 6. 完善个人信息后，ChatGPT 账号注册就完成了，可以开始使用了。
 
 ## ChatGPT 怎么用？
+
+注册后想给自己的账号升级会员，可以接着看 [ChatGPT Plus 安卓和 iPhone 订阅教程](/chatgpt-bank-card/)。
 
 和其它 AI 工具（Gemini、Grok、Claude，以及能看图的 [DeepSeek 多模态](/deepseek-vision-guide/)）一样，ChatGPT 能帮你搞定从日常问答、写作辅助到复杂问题分析的各种任务，关键是知道怎么把需求说清楚。
 

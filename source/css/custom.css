@@ -1816,3 +1816,47 @@ textarea:focus-visible,
 .nightmode .post-copyright .copyright-link__value a {
   color: #6db4f6;
 }
+
+/* 国内银行卡订阅图解。手机截图与对应步骤配对，窄屏按阅读顺序堆叠。 */
+.cb-anchor { scroll-margin-top: 6rem; }
+.cb-routes { border-top: 2px solid currentColor; padding-top: 1rem; }
+.cb-routes > div, .cb-label { display: flex; gap: 1rem; align-items: center; }
+.cb-routes > div { margin-bottom: 1.5rem; }
+.cb-routes strong { border: 1px solid; border-radius: 5px; padding: .35em; font-size: .9em; }
+.post-body .cb-routes a {
+  flex: 1; text-align: center; font-size: .85em; line-height: 1.55;
+  color: inherit; border: 0; text-decoration: none;
+}
+.cb-routes b, .cb-label span {
+  display: block; width: 2.4em; line-height: 2.4em; border-radius: 50%;
+  text-align: center; margin: 0 auto .4em; background: #17191d; color: white;
+}
+.cb-routes .cb-focus { background: #d3212d; }
+.cb-label { align-items: baseline; gap: .65em; margin-bottom: .65em; }
+.cb-label span { flex: none; background: #1262dc; font-size: .8em; margin: 0; width: 2em; line-height: 2em; }
+.cb-routes a:hover b { background: #1262dc; }
+.cb-prep, .cb-alert { padding: 1em; margin: 1.4em 0; border-radius: 10px; }
+.cb-prep, .cb-note { background: rgba(77,129,198,.09); }
+.cb-alert, .cb-warn { background: rgba(218,48,61,.07); border-left: 3px solid #dc3343; }
+.cb-note, .cb-warn { padding: .6em .9em; }
+.cb-note { border-left: 3px solid #1262dc; }
+.cb-pair, .cb-cards {
+  display: grid; gap: 1.4rem; align-items: start; margin: 1.5rem 0;
+  grid-template-columns: minmax(0,1fr) minmax(180px,34%);
+}
+.cb-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.cb-pair, .cb-step, .cb-routes { overflow-wrap: anywhere; }
+.cb-step { margin: 1.6em 0; }
+.post-body .cb-image { width: 100%; margin: 0 auto; padding: 0; background: none; }
+.post-body .cb-image a { display: block; border: 0; }
+.post-body .cb-image img { display: block; width: 100%; height: auto; margin: 0; }
+.post-body .cb-mobile { max-width: 310px; }
+.cb-image figcaption { font-size: .85em; opacity: .8; line-height: 1.6; margin-top: .6em; }
+@media (max-width: 680px) {
+  .cb-pair, .cb-cards { grid-template-columns: 1fr; gap: .75rem; }
+  .cb-routes > div { flex-direction: column; align-items: stretch; gap: .65rem; }
+  .cb-routes strong { text-align: center; }
+  .post-body .cb-routes a { display: flex; align-items: center; gap: .7em; text-align: left; }
+  .cb-routes b { flex: none; margin: 0; }
+  .cb-routes br { display: none; }
+}

@@ -1,7 +1,7 @@
 ---
 title: ChatGPT Plus 合租怎么买（2026）：69.88 元拼车、额度限制与避坑
 date: 2026-12-16 20:30:00
-updated: 2026-12-16 20:30:00
+updated: 2026-12-29 14:58:19
 categories: 冲浪装备
 tags: [ChatGPT, AI合租, 环球巴士, ChatGPT Plus, 拼车]
 keywords: chatgpt plus 合租,chatgpt plus怎么买,chatgpt plus多少钱,chatgpt拼车,chatgpt plus合租靠谱吗,chatgpt plus合租平台,chatgpt plus合租限制,chatgpt plus拼车,chatgpt plus合租优惠码,chatgpt plus合租能用codex吗,chatgpt plus镜像,chatgpt合租哪个好
@@ -26,6 +26,8 @@ faq:
   - q: "只想用 Codex 写代码，该买哪种？"
     a: "排除拼车和镜像——两者都用不了 Codex。剩下三条：自己绑海外卡开官方 Plus（最稳，但要过支付关）、给已有账号代充（按官方价走，平台收服务费）、买独享成品号。Codex 的安装配置看本站的 Codex 安装使用教程。"
 related:
+  - slug: chatgpt-bank-card
+    text: 国内银行卡怎么订阅 ChatGPT Plus？安卓和 iPhone 图文教程（2026）
   - slug: ai-llm-buy-guide
     text: AI 大模型合租总览（2026）：Claude、Gemini、Grok 怎么买便宜
   - slug: chatgpt-vpn-guide
@@ -97,6 +99,8 @@ related:
 | 镜像站 | 支付宝 | 根本不是 OpenAI 账号 |
 
 想自己注册官方账号的，网络和邮箱两道坎怎么过，[ChatGPT 国内使用教程](/chatgpt-vpn-guide/)讲得最细。
+
+不想和别人共用账号？[国内银行卡订阅 ChatGPT Plus 教程](/chatgpt-bank-card/) 里有 Google Play 和 App Store 的付款截图。
 
 ## 三、拼车是什么原理：5 人一车，一个车位一份钱
 

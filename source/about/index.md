@@ -1,13 +1,13 @@
 ---
 title: 关于本站
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 13 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 21 篇、网络冲浪实践教程 13 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>48</b><span>篇长文</span></div>
+  <div class="stat"><b>49</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>107</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
@@ -31,9 +31,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">AI 工具实测</span>
-    <span class="lane-badge">20 篇</span>
+    <span class="lane-badge">21 篇</span>
   </div>
-  <p class="lane-desc">Claude、Codex、Gemini、Cursor 这些工具，我是真的拿来干活的：写代码、跑长任务、横向对比，用过一段时间之后才告诉你它值不值、适合谁。</p>
+  <p class="lane-desc">Claude、Codex、Gemini、Cursor 这些工具，我是真的拿来干活的：写代码、跑长任务、横向对比，用过一段时间之后才告诉你它值不值、适合谁。这里也有<a href="/chatgpt-bank-card/">ChatGPT 会员订阅</a>的安卓和苹果图文教程。</p>
   <p class="lane-links">
     <a href="/deepseek-vision-guide/">DeepSeek 多模态实测</a>
     <a href="/chatgpt-vpn-guide/">ChatGPT 国内使用教程</a>
@@ -129,7 +129,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   "@type": "AboutPage",
   "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：48 篇长文与 107 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：49 篇长文与 107 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {

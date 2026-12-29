@@ -72,7 +72,9 @@ if theme.sougou_site_verification
 
 // og:image 兜底：文章页有 photos/top_image 走默认；首页/关于等无图页传站点 banner，
 // 保证社交分享（微信/QQ/Twitter/Telegram）永远有缩略图；有图页用大图分享卡
-if (page.photos && page.photos.length) || page.top_image || page.banner_img
+if page.top_image && !(page.photos && page.photos.length)
+  != open_graph({ image: page.top_image, twitter_card: 'summary_large_image', description: meta_description })
+else if (page.photos && page.photos.length) || page.banner_img
   != open_graph({ twitter_card: 'summary_large_image', description: meta_description })
 else
   != open_graph({ image: config.url + '/images/banner.webp', description: meta_description })
@@ -105,7 +107,7 @@ if is_post()
       "dateModified": "#{date_xml(page.updated || page.date)}",
       "description": !{JSON.stringify((page.description || page.excerpt || '').substring(0, 300))},
       "image": "#{schema_image}",
-      "author": { "@type": "Person", "name": "#{config.author}", "url": "#{config.url}" },
+      "author": !{JSON.stringify(page.author ? { "@type": "Person", name: page.author } : { "@type": "Person", name: config.author, url: config.url })},
       "publisher": { "@type": "Organization", "name": "#{config.title}", "logo": { "@type": "ImageObject", "url": "#{config.url}/images/aisurf-avatar.png" } }
     }
 
