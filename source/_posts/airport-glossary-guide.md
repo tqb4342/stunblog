@@ -1,7 +1,7 @@
 ---
 title: Clash 机场名词解释字典（2026）：节点/订阅/倍率/中转/原生IP 黑话全科普
 date: 2026-11-26 09:30:00
-updated: 2026-11-26 09:30:00
+updated: 2026-12-29 10:02:00
 categories: 冲浪实践
 tags: [Clash, 机场, 名词解释, V2Ray, VLESS, Trojan, Reality, 科学上网]
 keywords: 机场名词解释,科学上网术语,节点是什么,订阅是什么,机场倍率,中转线路,原生IP,V2Ray,VLESS,Trojan,Reality,协议科普,机场黑话,机场术语,clash术语,fake-ip,机场中转,tun模式,节点订阅,解锁是什么意思
@@ -22,6 +22,8 @@ faq:
   - q: "新手第一个订阅去哪买？"
     a: "挑口碑机场入门套餐即可，我自己长期用一枝红杏（99 元/年入门版），购买后后台直接生成 Clash 订阅链接。怎么判断机场靠不靠谱的三条硬标准，看本站 VPN 选型总览。"
 related:
+  - slug: freego-guide
+    text: 科学上网新手入门（2026）：机场、VPN、自建 VPS 怎么选？附四平台教程与避坑指南
   - slug: clash-protocols-guide
     text: Clash 协议对比：VMess/VLESS/Trojan/Reality 怎么选
   - slug: airport-lines-guide
@@ -44,6 +46,8 @@ related:
 - **原生 IP**：被目标服务识别为「真实本地用户」的 IP，解锁 Netflix/ChatGPT 的关键
 
 ## 基础黑话：机场、节点、订阅、倍率
+
+如果你正对着客户端找这些词，可以把 [Clash 新手四步图解](/freego-guide/) 放在旁边。对照截图找一下订阅、当前节点和代理模式，再看下面的解释，会更容易分清它们各管什么。
 
 ### 机场是什么
 

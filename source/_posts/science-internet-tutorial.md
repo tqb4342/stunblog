@@ -1,7 +1,7 @@
 ---
 title: 科学上网保姆级教程（2026）：Clash 机场、VPN、自建 VPS 对比与新手上手
 date: 2026-12-09 16:00:00
-updated: 2026-12-09 21:30:00
+updated: 2026-12-29 10:02:00
 categories: 冲浪实践
 tags: [科学上网, 翻墙, 上网安全, VPS自建]
 keywords: 科学上网教程,科学上网教程2026,科学上网保姆级教程,魔法上网教程,魔法上网是什么,自建VPS成本,VPS换IP,VPS自建教程,VPS的IP被封怎么办,订阅链接泄露,在线订阅转换安全,Kill Switch是什么,公共WiFi安全,商业VPN是什么,科学上网违法吗,翻墙法律风险,Clash客户端推荐,机场还是自建
@@ -9,6 +9,8 @@ description: 科学上网保姆级教程：为什么需要、上网之后能做�
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-science-tutorial.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-science-tutorial.webp]
 related:
+  - slug: freego-guide
+    text: 科学上网新手入门（2026）：机场、VPN、自建 VPS 怎么选？附四平台教程与避坑指南
   - slug: science-internet-guide
     text: 科学上网入门（2026）：VPN、机场、VPS 三大方案怎么选、从原理到上手
   - slug: best-vpn-guide
@@ -129,6 +131,8 @@ faq:
 - 参与全球在线社区，分享想法和经验
 
 ## 三、快速开始（3 分钟）
+
+如果你已经导入了订阅，节点旁边有延迟数字，却不知道浏览器有没有用上它，直接看 [四步验证 Clash 是否生效](/freego-guide/)。里面用同一张首页截图对照系统代理和规则模式，再教你读一条实际连接。
 
 只想尽快“能用起来”的话，按下面流程做就够了：
 

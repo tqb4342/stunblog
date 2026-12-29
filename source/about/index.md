@@ -1,13 +1,13 @@
 ---
 title: 关于本站
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 12 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 20 篇、网络冲浪实践教程 13 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>47</b><span>篇长文</span></div>
+  <div class="stat"><b>48</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>107</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
@@ -37,6 +37,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   <p class="lane-links">
     <a href="/deepseek-vision-guide/">DeepSeek 多模态实测</a>
     <a href="/chatgpt-vpn-guide/">ChatGPT 国内使用教程</a>
+    <a href="/ai-video-tools-guide/">AI 视频生成工具对比</a>
     <a href="/codex-install-guide/">Codex 安装使用教程</a>
     <a href="/dsh-update-guide/">DeepSeek Harness 大更新</a>
   </p>
@@ -45,9 +46,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">网络冲浪实践</span>
-    <span class="lane-badge">12 篇</span>
+    <span class="lane-badge">13 篇</span>
   </div>
-  <p class="lane-desc">怎么更稳、更快地访问整个互联网：从入门选方案（VPN / 机场 / VPS）、新手上手五步，到 Windows / Mac / 安卓 / iPhone 四平台怎么配、挑协议、查黑话字典、连不上怎么排障，再到自建 VPS 的换 IP 成本、安全习惯与合规边界都写了。</p>
+  <p class="lane-desc">从入门选方案（VPN / 机场 / VPS）到 Windows、Mac、安卓和 iPhone 的具体设置，都有图文教程。第一次用 Clash，可以跟着<a href="/freego-guide/">四步图解</a>检查订阅、代理开关和连接记录。这里也讲线路协议怎么挑、连不上怎么排障，还有黑话字典、自建 VPS 的换 IP 成本、安全习惯与合规边界。</p>
   <p class="lane-links">
     <a href="/best-vpn-guide/">VPN 选型总览</a>
     <a href="/windows-internet-guide/">Windows 科学上网教程</a>
@@ -106,10 +107,10 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
     <span class="hot-title">DeepSeek 多模态实测：V4.1 Flash 看图能力、接入教程与价格</span>
     <span class="hot-pv"><span data-pv-path="/deepseek-vision-guide/">--</span> 阅读</span>
   </a>
-  <a class="hot-item" href="/android-internet-guide/">
+  <a class="hot-item" href="/video-websites/">
     <span class="hot-rank">4</span>
-    <span class="hot-title">安卓手机翻墙教程：ClashA 从零配置，新手一次跑通</span>
-    <span class="hot-pv"><span data-pv-path="/android-internet-guide/">--</span> 阅读</span>
+    <span class="hot-title">国外视频网站盘点：短视频、直播与流媒体平台</span>
+    <span class="hot-pv"><span data-pv-path="/video-websites/">--</span> 阅读</span>
   </a>
   <a class="hot-item" href="/apple-id-buy-guide/">
     <span class="hot-rank">5</span>
@@ -128,7 +129,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   "@type": "AboutPage",
   "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：47 篇长文与 107 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：48 篇长文与 107 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {
