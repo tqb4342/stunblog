@@ -1,11 +1,11 @@
 ---
-title: DeepSeek 多模态实测（2026）：V4.1 Flash 看图能力、接入教程与价格
+title: DeepSeek多模态识图实测（2026）：V4.1 Flash图片识别、接入与价格
 date: 2026-11-09 10:00:00
 updated: 2026-11-09 10:00:00
 categories: AI工具
 tags: [DeepSeek, 多模态, AI工具, 图像识别]
 keywords: deepseek多模态,deepseek看图,deepseek v4.1,deepseek v4.1 flash,deepseek-flash,deepseek vision,deepseek接入教程,deepseek价格,deepseek识图,deepseek图像识别,deepseek api,deepseek-v4-flash-vision-exp,大模型多模态,多模态模型,ai识图,发票识别,报错截图识别,deepseek怎么接入,deepseek能看图吗
-description: DeepSeek 能看图了：V4.1 Flash 上线原生多模态，改一个模型 ID 就能接入。附网页复刻、报错截图定位、发票识别三个真实实测、价格与避坑点，看完就能上手。
+description: DeepSeek多模态能识图吗？本文以网页复刻、报错截图和发票识别为例，介绍V4.1 Flash的图片识别实测、接入方法、价格与使用注意事项。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/deepseek-vision-banner.webp]
 related:
   - slug: codex-install-guide
