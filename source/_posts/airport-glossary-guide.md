@@ -1,7 +1,7 @@
 ---
 title: Clash 机场名词解释字典（2026）：节点/订阅/倍率/中转/原生IP 黑话全科普
 date: 2026-11-26 09:30:00
-updated: 2026-12-29 10:02:00
+updated: 2026-12-30 11:04:53
 categories: 冲浪实践
 tags: [Clash, 机场, 名词解释, V2Ray, VLESS, Trojan, Reality, 科学上网]
 keywords: 机场名词解释,科学上网术语,节点是什么,订阅是什么,机场倍率,中转线路,原生IP,V2Ray,VLESS,Trojan,Reality,协议科普,机场黑话,机场术语,clash术语,fake-ip,机场中转,tun模式,节点订阅,解锁是什么意思
@@ -69,6 +69,8 @@ related:
 机场提供一个 URL，粘进 Clash 的订阅界面，就能自动拉取全部节点信息并定期更新——机场换节点、修线路，你这边一键更新就行，不用手动改配置。链接通常以 `.yaml` 或 `.txt` 结尾。
 
 还没有订阅的话，可以从口碑机场起步——我自己长期用的是[一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)（99 元/年入门版），购买后后台直接生成 Clash 订阅链接。
+
+已经买了套餐，却找不到订阅地址？看 [一枝红杏后台获取订阅链接和导入 Clash 的图解](/Open-Internet/#3-下载-Clash-Verge-Rev，复制订阅链接)。
 
 ### 倍率（Ratio）
 

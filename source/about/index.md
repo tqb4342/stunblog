@@ -1,13 +1,13 @@
 ---
 title: 关于本站
-description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 21 篇、网络冲浪实践教程 13 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
+description: 一个爱折腾的开发者写的中文博客：AI 工具真实实测 21 篇、网络冲浪实践教程 14 篇、Telegram 与账号合租装备指南 15 篇，另维护 107 个工具的 AI 工具箱导航。全部亲手用过才写，没有云评测。
 keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,网络配置教程,aikits
 ---
 
 这里专写 **AI 工具**与**网络冲浪**，落笔的是一个爱折腾的开发者。
 
 <div class="about-stats">
-  <div class="stat"><b>49</b><span>篇长文</span></div>
+  <div class="stat"><b>50</b><span>篇长文</span></div>
   <div class="stat"><b>3</b><span>条内容线</span></div>
   <div class="stat"><b>107</b><span>工具导航</span></div>
   <div class="stat stat-hot"><b>100<i>%</i></b><span>亲手实测</span></div>
@@ -46,9 +46,9 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
 <div class="lane-card">
   <div class="lane-head">
     <span class="lane-name">网络冲浪实践</span>
-    <span class="lane-badge">13 篇</span>
+    <span class="lane-badge">14 篇</span>
   </div>
-  <p class="lane-desc">从入门选方案（VPN / 机场 / VPS）到 Windows、Mac、安卓和 iPhone 的具体设置，都有图文教程。第一次用 Clash，可以跟着<a href="/freego-guide/">四步图解</a>检查订阅、代理开关和连接记录。这里也讲线路协议怎么挑、连不上怎么排障，还有黑话字典、自建 VPS 的换 IP 成本、安全习惯与合规边界。</p>
+  <p class="lane-desc">从入门选方案（VPN / 机场 / VPS）到 Windows、Mac、安卓和 iPhone 的具体设置，都有图文教程。第一次用 Clash，可以先看<a href="/Open-Internet/">梯子工具上手教程</a>，再跟着<a href="/freego-guide/">四步图解</a>检查订阅、代理开关和连接记录。这里也讲线路协议怎么挑、连不上怎么排障，还有黑话字典、自建 VPS 的换 IP 成本、安全习惯与合规边界。</p>
   <p class="lane-links">
     <a href="/best-vpn-guide/">VPN 选型总览</a>
     <a href="/windows-internet-guide/">Windows 科学上网教程</a>
@@ -129,7 +129,7 @@ keywords: 关于本站,关于作者,AI冲浪指南,博客介绍,AI工具实测,�
   "@type": "AboutPage",
   "name": "关于本站",
   "url": "https://aikits.cc/about/",
-  "description": "AI 工具与网络冲浪实践博客：49 篇长文与 107 个工具的导航，全部亲手用过才写。",
+  "description": "AI 工具与网络冲浪实践博客：50 篇长文与 107 个工具的导航，全部亲手用过才写。",
   "inLanguage": "zh-CN",
   "isPartOf": { "@type": "WebSite", "name": "aikits", "url": "https://aikits.cc/" },
   "mainEntity": {
