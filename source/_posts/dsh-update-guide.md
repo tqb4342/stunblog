@@ -1,11 +1,11 @@
 ---
 title: DeepSeek Harness v0.2.3 大更新（2026）：任务时间线、代码审阅与 Git 插件源解读
 date: 2026-11-26 11:20:00
-updated: 2026-11-26 11:20:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [DeepSeek, DeepSeek Harness, AI Agent, 更新, Cordis]
 keywords: deepseek harness更新,deepseek harness v0.2.3,dsh更新,deepseek harness时间线,deepseek harness代码审阅,deepseek harness插件市场,deepseek harness连接器,deepseek harness computer use,deepseek harness windows,dsh插件源,git仓库插件,deepseek harness ptc,Python PTC移除,deepseek harness升级,cordis 4.0
-description: DeepSeek Harness v0.2.3-alpha.1 大更新逐项解读：任务时间线插件让 Agent 执行不再是黑盒，独立 Code Review 页面支持与 Agent 协作审代码，Git 仓库可直接当插件源（私有仓库也行），飞书企业微信钉钉等 7 类连接器接入，Computer Use 实验性支持 Windows；另有 Python PTC 移除、Cordis 4.0 接口变更这些升级前必须知道的破坏性改动。
+description: DeepSeek Harness v0.2.3-alpha.1 怎么升级？介绍任务时间线、代码审阅、Git 插件源和 Windows 电脑操作，提醒升级前检查 Python PTC 与 Cordis 接口变动。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/deepseek-harness-update-banner.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/deepseek-harness-update-banner.webp]
 faq:

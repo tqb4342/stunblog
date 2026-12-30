@@ -1,83 +1,75 @@
 ---
 title: DeepSeek多模态识图实测（2026）：V4.1 Flash图片识别、接入与价格
 date: 2026-11-09 10:00:00
-updated: 2026-11-09 10:00:00
+updated: 2026-12-30 23:18:05
 categories: AI工具
 tags: [DeepSeek, 多模态, AI工具, 图像识别]
 keywords: deepseek多模态,deepseek看图,deepseek v4.1,deepseek v4.1 flash,deepseek-flash,deepseek vision,deepseek接入教程,deepseek价格,deepseek识图,deepseek图像识别,deepseek api,deepseek-v4-flash-vision-exp,大模型多模态,多模态模型,ai识图,发票识别,报错截图识别,deepseek怎么接入,deepseek能看图吗
-description: DeepSeek多模态能识图吗？本文以网页复刻、报错截图和发票识别为例，介绍V4.1 Flash的图片识别实测、接入方法、价格与使用注意事项。
+description: DeepSeek 多模态能看图吗？看网页复刻、报错定位和发票识别三组实测，附 V4.1 Flash 图片上传示例、识图失败排查和单次 API 费用估算。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/deepseek-vision-banner.webp]
 related:
-  - slug: codex-install-guide
-    text: Codex 安装使用教程：Trae 配置与登录全流程
+  - slug: deepseek-harness-guide
+    text: DeepSeek Harness 教程（2026）：安装配置、四种模式与插件玩法
+  - slug: gemini-guide
+    text: Gemini 国内怎么用（2026）：地区限制、网络准备到免费上手
+  - slug: kimi-k31-pro-guide
+    text: Kimi K3.1 Pro 实测（2026）：草图变 3D 网页、全球第四，免费就能用
+  - slug: multimodel-game-assets
+    text: DeepSeek 1017 批量造游戏素材（2026）：多模型分工与成本账全拆解
   - slug: ai-tools-network-guide
-    text: AI 编程工具网络配置：TUN 模式与节点挑选
-  - slug: windows-internet-guide
-    text: Windows 翻墙教程：Clash Verge 从零配置
+    text: AI 编程工具连不上？Trae / Cursor / Codex 网络配置一篇搞定（2026）
+faq:
+  - q: "DeepSeek 多模态识图用哪个模型？"
+    a: "官方 API 使用 deepseek-flash。旧实验模型已下线，旧名称的请求也由当前 Flash 处理。"
+  - q: "只把图片路径发给 DeepSeek 就能识别吗？"
+    a: "本地路径只在你的电脑上有效。请用附件上传，或通过接口发送图片数据、可访问的图片链接或文件 ID。"
+  - q: "DeepSeek 识图支持哪些图片格式？"
+    a: "官方接口支持 JPEG、PNG、GIF 和 WebP。报错截图优先用清晰的 PNG，长图可以分段上传。"
+  - q: "DeepSeek 识图按张收费吗？"
+    a: "Flash 的图像理解按输入和输出 token 计费。图片计入输入，输出越长，费用也会增加。"
+  - q: "怎么减少 DeepSeek 识别表格时串列？"
+    a: "每次裁图都保留表头、行名和单位，要求模型保留空单元格。金额、日期和编号要逐项和原图核对。"
 ---
 
-> 🔍 这篇写给**在用 DeepSeek、或者打算把它接进自己工作流的朋友**：三个真实实测场景（网页复刻、报错定位、发票识别）+ 改一个模型 ID 就能用的接入方法 + 价格账，一次讲完。只想看结论的，直接跳「30 秒速答」。
+> 🔍 本文是本站 **「AI 工具」系列的 DeepSeek 识图篇**。下文保留了网页、报错和发票三组实测截图。接 API 的读者可以直接看[图片请求示例](#怎么接入)。
 
 <!-- more -->
 
-用 DeepSeek 的朋友多少都遇到过这种尴尬：想让它看一眼截图里的报错，它回你「我无法查看图片」；想让它认张发票，它说「请提供文字」。说白了，过去很长一段时间它就是个纯文本模型，**「能看图」这件事一直是空白**。
-
-这个空白，八月下旬补上了——DeepSeek 发了个实验性多模态模型，**deepseek-v4-flash-vision-exp**。
-
-而 9 月 10 日，这件事又往前走了一步：DeepSeek 发布 **V4.1 Flash**，视觉能力从「外挂实验」转正为「原生多模态」。这篇文章把两代都讲清楚：怎么看、怎么接、多少钱。
+DeepSeek 能直接看图。拿报错截图来说，先问「文件名、行号和错误原文分别是什么」，核对无误后再让它改代码。如果第一步就把 682 看成了 632，后面的修复建议再详细也没用。
 
 ## 30 秒速答
 
-- **它是什么**：DeepSeek 首个支持图像输入的模型，能描述图片、识别截图文字、分析图表
-- **2026 年 9 月更新**：V4.1 Flash（9/10 发布）原生多模态上线，视觉从外挂转正，新接入用 `deepseek-flash`
-- **怎么接入**：改模型 ID 就行——新接入用 `deepseek-flash`，旧集成沿用 `deepseek-v4-flash-vision-exp` 也兼容，不需要重新搭环境
-- **支持格式**：JPEG、PNG、GIF、WebP（按文件实际内容识别，不看后缀名）
-- **价格**：输入（缓存命中）约 0.05 - 0.1 元/百万 tokens，输出约 4.5 - 9 元/百万 tokens
-- **实测能力**：网页复刻、报错定位、发票识别三个场景都能干
+- **能看什么**　截图里的文字、网页布局和图表都能问。要提取表格，记得说明空白格怎么处理。
+- **选哪个模型**　官方 API 用 `deepseek-flash`。截至 2026 年 12 月 30 日，对应 V4.1 Flash 1214。当前 `deepseek-v4-pro` 不支持图片输入。
+- **图片怎么传**　支持 JPEG、PNG、GIF 和 WebP。把图作为消息的一部分发送，单独粘贴本地文件路径没用。
+- **怎么计费**　图片按 token 计入输入。第一次发送新截图，先按缓存未命中估算，再加上输出费用。
+- **需要核对什么**　发票号码、金额小数点、报错行号都要对照原图。上传前把密钥、个人信息和客户资料遮住。
 
 ## deepseek-v4-flash-vision-exp 是什么
 
-名字里有两个关键信息：**v4**，说明它是 V4 系列；**vision**，说明它终于能「看」了。
+这是早期实验模型名。旧代码里用这个名字仍能收到回复，但实验模型已经下线，请求会转给当前的 Flash。要复现老项目，除了请求里的模型名，还要保存测试日期和接口返回的模型版本。
 
-最省事的是接入方式——不需要重新搭环境，只要把 API 里的模型名换成 `deepseek-v4-flash-vision-exp`，就能直接调用图片能力。以前接过 DeepSeek 的人，**改一个模型 ID 就能用**。
+![DeepSeek 实验模型时期的历史价格表，当前价格见下文](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_10.png)
 
-官方支持三种能力：描述图片、识别截图里的文字、分析图表。格式支持 JPEG、PNG、GIF、WebP。有个细节值得单独提：它是按文件的**实际内容**判断格式，而不是看文件名后缀——你把一个 PNG 改名成 .txt 丢给它，它照样认得出来。
+上图保留作版本对照。本文的三组案例沿用原稿截图，12 月这次更新核对了接口和价格，没有用 1214 版重跑这三组样本。
 
-![DeepSeek v4 flash vision exp 能力价格对比表](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_10.png)
+## 识别一张截图要多少钱？
 
-这张图是官方文档给出的能力/价格总表。横向对比 deepseek-v4-flash、deepseek-v4-pro 和 deepseek-v4-flash-vision-exp：上下文长度都是 1M，输出最大 384K，Json Output、Tool Calls、Responses API、Anthropic API 都支持；v4-flash-vision-exp 的输入价和 v4-flash 一致（缓存命中 0.05 / 0.1 元），输出价（4.5 / 9 元）也差不多，相当于**多模态能力基本是加量不加价**。
+按 [DeepSeek 官方人民币价目表](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) 2026 年 12 月 30 日的 Flash 价格，每百万 token 的费用如下。
 
-## 2026 年 9 月更新：V4.1 Flash，视觉从「外挂」转正「原生」
+| 计费项 | 空闲时段 | 高峰时段 |
+| --- | ---: | ---: |
+| 输入（缓存命中） | 0.02 元 | 0.04 元 |
+| 输入（缓存未命中） | 1 元 | 2 元 |
+| 输出 | 4 元 | 8 元 |
 
-上面讲的 vision-exp 是 8 月的临时答案。9 月 10 日，DeepSeek 发布 **V4.1 Flash**，看图从实验能力变成了模型的正式组成部分，区别是架构级的：
+北京时间周一至周五的 9:00–12:00 和 14:00–18:00 为高峰时段，中国法定节假日除外。
 
-- **vision-exp 是外挂**：在纯文本的 V4 Flash 上外接一个视觉编码器，图文两条通路、后期融合。能用，但跨模态推理偏弱，而且挂着「实验」标签
-- **V4.1 Flash 是原生**：图像从预训练第一天起就在训练语料里，视觉编码器（DeepSeek-ViT）从零与文本主干一起训练，图文共享同一个表示空间——不再有单独的 vision 分支，也没有「Exp」后缀
-
-官方公布的视觉基准：**DocVQA 95.6**（扫描文档/表单问答，对应下面发票识别那个场景）、**RefCOCO 86.0**（在图里定位指定元素，对应截图找按钮的 Agent 场景）、CVBench 77.9、MMMU-Pro 56.5。对照本文的三个实测场景：发票识别、报错截图定位这类任务，在 V4.1 上只会更稳。
-
-接入同步简化：模型 ID 统一为 `deepseek-flash`，旧的 `deepseek-v4-flash-vision-exp` 走路由兼容、逐步淘汰；价格维持 Flash 档。一句话：**新代码直接按 V4.1 写，老集成不用急着改**。
-
-补一条最新动态：10 月 17 日 V4.1 Flash 升级到了 1017 版本，11 项基准全涨、多模态相关项也在其中（BabyVision 92.5），价格和模型名照旧不变。
-
-## 价格：一杯奶茶钱
-
-价格按 token 计费，图片会被换算成 token，和文字一起算。
-
-实测口径（每百万 tokens）：
-
-| 项目 | 空闲时段 | 高峰时段 |
-|---|---|---|
-| 输入（缓存命中） | 0.05 元 | 0.1 元 |
-| 输出 | 4.5 元 | 9 元 |
-
-什么概念？普通用户日常跑点识图、分析截图的量，一个月下来可能花不了一杯奶茶钱。便宜，一直是 DeepSeek 最大的标签之一。
-
-> 注：以上为「缓存命中」口径的输入价，未命中价以官方定价页为准。
+假设一张图连同提问共用 1,000 个输入 token，全部未命中缓存，回答用了 500 个输出 token。空闲时段这次约花 **0.003 元**，高峰时段约 **0.006 元**。这是算例，每张图的尺寸和回答长度都不一样，实际用量看响应中的 `usage`。
 
 ## 三个实测：它到底「看」得怎么样
 
-光说不练假把式。实测挑了三个最能说明问题的场景，逐个看。
+看下面三张结果图时，可以分别核对布局、行号和字段。
 
 **第一个，网页复刻。** 把 GitHub 一个前端页面的截图直接丢给模型，让它照着复刻。结果模型把整个页面的基础信息结构都读懂了，还原度还不错。但放大对比之后，和 Kimi 的 K3 比还是差一些——K3 连头像这种细节都能还原得更好。
 
@@ -85,7 +77,7 @@ related:
 
 上图是复刻后的页面效果，左侧仓库列表、中间 Home Feed、右侧 changelog 的基本结构都还原出来了。细看头像、阴影这些细节还不够精致，但作为一个「只看图就搭页面」的 demo，已经能省掉大量手写布局的时间。
 
-**第二个，报错截图。** 把一段报错代码的截图丢过去，模型直接定位到 `github-dashboard.html` 的 682 行，指出问题出在一个空对象还被继续读取 user 属性，报错类型是 `TypeError: Cannot read properties of null`。定位完原因还不算完，它顺手把空值保护逻辑补上、把代码改了。从看图、定位到修复，一条龙。
+**第二个，报错截图。** 把一段报错代码的截图丢过去，模型直接定位到 `github-dashboard.html` 的 682 行，指出问题出在代码尝试读取 null 的 user 属性，报错类型是 `TypeError: Cannot read properties of null`。定位完原因还不算完，它顺手把空值保护逻辑补上、把代码改了。从看图、定位到修复，一条龙。
 
 ![DeepSeek 识别报错截图并定位修复代码](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_05.png)
 
@@ -95,38 +87,66 @@ related:
 
 ![DeepSeek 识别发票并整理成结构化表格](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_01.png)
 
-发票类型、发票号码、开票日期、购买方、销售方等字段都按表格列了出来。这种「截图 → 结构化数据」的能力，自动化做报销、票据归档基本够用了。
-
-说实话，前两个案例确实惊艳，但发票识别这种，其实是合格的图像理解模型本该有的基本功——做到是应该的，做不到才奇怪。
+核对发票时，先检查号码开头的 0 有没有丢，再看「金额」和「价税合计」有没有串列。可以加一句「看不清的字段填 null，不要推算」。这比拿到一张排版整齐、却不知道哪些数字是猜的表格更方便复核。
 
 ## 怎么接入
 
-除了官方 API，几个主流 Agent 都能直接接：Codex 里能用，WorkBuddy 里能用，Claude Code 也能接。甚至 Obsidian 的 WeSight 插件接入之后也能直接识图——比如让模型数一数图片里有几个人，它也能答上来。
+在支持上传图片的对话界面，先点附件按钮选图，等图片缩略图出现，再发送问题。用 API 时，下面这段 Python 会读取当前目录的 `error.png`。先安装 OpenAI Python SDK，并在本机设置环境变量 `DEEPSEEK_API_KEY`。运行示例会把图片发送给 DeepSeek，并按实际用量计费。
 
-有一个前置条件要先说清楚：**DeepSeek 的 API 国内直连没问题，但 Codex、Claude Code 这些海外 Agent 本身需要科学上网环境**。还没解决的，[Windows 翻墙教程](/windows-internet-guide/) 从零配一遍；已经能翻墙但编辑器里还是转圈的，看 [AI 编程工具网络配置](/ai-tools-network-guide/) 开 TUN 模式。机场我用的是 [一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，七八年的老牌，没断过流。
+```python
+import base64
+import os
+from pathlib import Path
+from openai import OpenAI
 
-接入步骤就一步：把模型 ID 改成 `deepseek-flash`（V4.1 原生多模态；旧集成里的 `deepseek-v4-flash-vision-exp` 仍兼容可用）。不管是官方 API 还是各家 Agent，认准 ID 就行。想在 Codex 里跑的，安装配置看 [Codex 安装使用教程](/codex-install-guide/)，把 DeepSeek 配成模型供应商就能识图干活。
+client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"],
+                base_url="https://api.deepseek.com")
+data = base64.b64encode(Path("error.png").read_bytes()).decode("ascii")
+reply = client.chat.completions.create(
+    model="deepseek-flash",
+    messages=[{"role": "user", "content": [
+        {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{data}"}},
+        {"type": "text", "text": "逐字抄出错误原文、文件名和行号。看不清就标明。"}
+    ]}]
+)
+print(reply.choices[0].message.content)
+print(reply.usage)
+```
 
-![DeepSeek API 文档 model 列表](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_08.png)
+如果传的是 JPEG，文件名和 `image/jpeg` 类型要一起换。遇到报错，先按 [DeepSeek 图像理解文档](https://api-docs.deepseek.com/zh-cn/guides/vision/) 检查三处。
 
-官方文档里的 model 参数表把各型号列在一起，只需要把 model 字段替换成对应的模型名，图片输入接口就通了。这也是最省心的一点：不改动调用方式，只改一个名字。
+1. **模型说没看到图**　检查客户端有没有把图片放进 `content` 数组，只有一条文本消息时，模型读不到你电脑上的文件。
+2. **请求太大**　Base64 或外部链接方式的单图上限为 32 MiB，请求体上限为 48 MiB。Base64 编码还会增加体积。先裁掉无关区域，或按官方文档用 Files API 上传。
+3. **长截图的小字看错**　按区块裁开，表格每一块都带上表头。保留左右两侧的行号和单位，方便对照。
 
-一句话总结：以前 DeepSeek 只长了嘴，现在终于睁开了眼。
+![DeepSeek 早期 API 模型参数示例，当前示例使用 deepseek-flash](https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/img_08.png)
 
-## 这件事为什么值得关注
+如果通过 Agent 转发图片，还要确认它支持多模态消息。配置开发工具可以参考 [Codex 安装使用教程](/codex-install-guide/) 和 [DeepSeek Harness 入门](/deepseek-harness-guide/)。
 
-因为它补上了 DeepSeek 在 Agent 应用生态里最关键的一环。
+如果只有海外开发工具连不上，先分别测试 API 和工具本身的连接。不清楚该从哪台设备查起，可以看 [各平台网络配置入口](/science-internet-guide/)。电脑端可以参考 [Windows 网络配置](/windows-internet-guide/) 和 [AI 编程工具网络排障](/ai-tools-network-guide/)。我用的是 [一枝红杏](https://order.yizhihongxing.org/aff.php?aff=4818)，单独调用 DeepSeek 官方 API 无需为了这个示例额外买订阅。
 
-过去半年，DeepSeek 靠文本能力圈了一大波开发者，但很多人做 Agent、做工具的时候，一遇到图片输入就卡住。社区为了绕开这个限制，搞出了一堆插件和第三方方案——麻烦不说，还多一层数据风险。现在官方下场，问题从根上解决了。
+## 常见问题
 
-当然，国产模型里做多模态的不只 DeepSeek 一家，像 Kimi（最新的 K3.1 Pro 已经能草图变 3D 网页，[实测看这篇](/kimi-k31-pro-guide/)）、豆包的 Doubao-Seed-Evolving，支持得都比它早。所以这篇文章的主角不是「国产唯一」，而是「DeepSeek 终于跟上」。
+**DeepSeek 多模态识图用哪个模型？**
 
-顺带一提，识别之外，这颗模型的建模生产力也已经被人拿来干实事了——[有人用多模型分工一夜产出 1245 种游戏素材](/multimodel-game-assets/)，DeepSeek 在里面正是主力。
+官方 API 使用 deepseek-flash。旧实验模型已下线，旧名称的请求也由当前 Flash 处理。
 
-## 想试的话，三步
+**只把图片路径发给 DeepSeek 就能识别吗？**
 
-1. 去官方接口，把模型名改成 `deepseek-flash`（V4.1；旧的 `deepseek-v4-flash-vision-exp` 仍兼容）
-2. 在你常用的 Agent 里，丢一张图试试（截图报错、发票、网页都行）；想玩得更深、自己组装 Agent 的，DeepSeek 官方开源了 [DeepSeek Harness](/deepseek-harness-guide/)，模型、工具、界面全部可替换
-3. 效果好，就把它塞进你的日常流水线——丢截图比复制粘贴报错文字顺手多了
+本地路径只在你的电脑上有效。请用附件上传，或通过接口发送图片数据、可访问的图片链接或文件 ID。
 
-模型选型不止 DeepSeek 一家，[AI 工具箱](/ai-tools/) 收了各家主流工具，按分类挑组合。
+**DeepSeek 识图支持哪些图片格式？**
+
+官方接口支持 JPEG、PNG、GIF 和 WebP。报错截图优先用清晰的 PNG，长图可以分段上传。
+
+**DeepSeek 识图按张收费吗？**
+
+Flash 的图像理解按输入和输出 token 计费。图片计入输入，输出越长，费用也会增加。
+
+**怎么减少 DeepSeek 识别表格时串列？**
+
+每次裁图都保留表头、行名和单位，要求模型保留空单元格。金额、日期和编号要逐项和原图核对。
+
+## 写在最后
+
+同一张报错图也可以拿到 [Gemini](/gemini-guide/) 里试。先让两个模型逐字抄错误，再比修复方案，能分清问题出在读图还是推理。想看更多图片任务，可以接着看 [Kimi 草图转网页](/kimi-k31-pro-guide/) 和 [多模型协作制作游戏素材](/multimodel-game-assets/)。更多工具收在 [AI 工具箱](/ai-tools/)。

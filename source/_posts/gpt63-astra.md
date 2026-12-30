@@ -1,11 +1,11 @@
 ---
 title: GPT-6.3 Astra 值得升级吗（2026）：额度翻 3 倍、成本砍九成与避坑
 date: 2026-12-14 09:40:00
-updated: 2026-12-14 09:40:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [GPT-6.3, OpenAI, Astra, AI大模型, AI工具]
 keywords: GPT-6.3 Astra,GPT-6.3,GPT-6.3发布,GPT-6.3和GPT-6.2区别,GPT-6.3额度,GPT-6.3价格,GPT-6.3编程,GPT-6.3幻觉率,GPT-6.3 3D建模,GPT-6.3 Astra国内怎么用,GPT-6.3实测,原生音视频,持久模式,Terminal-Bench 4.1,AI音视频理解,Gemini 4 Neon,环球巴士
-description: OpenAI 2026-12-12 发布 GPT-6.3 Astra：Terminal-Bench 4.1 以 67.3% 登顶，同任务成本只有 Claude Fable 5.2 的十分之一；Plus/Pro/Business 额度翻 3 倍，API 不涨价还提速 25%。但幻觉率涨到 64%。本文拆解跑分账本、原生音视频、持久模式与国内上车路径。
+description: GPT-6.3 Astra 值得升级吗？从编程测试、任务成本、订阅额度和 API 价格看变化，结合音视频与持久模式说明哪些结果还需要人工核对。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gpt63-release.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gpt63-release.webp]
 faq:

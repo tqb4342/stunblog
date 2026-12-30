@@ -1,11 +1,11 @@
 ---
 title: 小米 MiMo Desktop 实测（2026）：小米版 Codex，一张图建 3D 模型，邀测免费
 date: 2026-11-24 10:30:00
-updated: 2026-11-24 10:30:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [小米MiMo, MiMo Desktop, 小米版Codex, AI Agent, 3D建模, AI工具]
 keywords: 小米mimo desktop,小米版codex,mimo desktop邀测,mimo-x-pro,mimo-x-flash,小米ai桌面,mimo desktop怎么申请,mimo desktop实测,ai建模blender,ai做ppt,ai写网页,国产ai agent,mimo desktop下载,mimo桌面版
-description: 小米 MiMo Desktop（「小米版 Codex」）邀测实测：一张参考图自动调 Blender 建出 90+ 零件的机械键盘并做爆炸动画，截图加录屏复刻 GSAP 官网动效，跨会话把报告做成 PPT。Goal/Smart 模式、Skill 复用（40 分钟变 5 分钟）、缓存命中率 99% 的成本控制，附国内/海外邀测申请入口——海外旗舰额度烧得肉疼的，先来免费白嫖这个。
+description: 小米 MiMo Desktop 实测，从参考图生成机械键盘 3D 模型、复刻网页动效，再把报告做成 PPT。附 Goal 与 Smart 模式、技能复用和邀测申请方法。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/mimo-desktop-guide-banner.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/mimo-desktop-guide-banner.webp]
 faq:

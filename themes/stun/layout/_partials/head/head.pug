@@ -5,11 +5,19 @@
   var description = __('description') !== 'description' ? __('description') : config.description;
   var keywords = config.author + ', ' + config.title;
   var title_suffix = ' | ' + title;
+  var pageNumber = page.current > 1 ? '第 ' + page.current + ' 页' : '';
+  var archivePeriod = page.year ? page.year + ' 年' + (page.month ? ' ' + page.month + ' 月' : '') : '全部';
+  var listDescription;
 
   if (is_home()) {
     title = title + ((theme.index_subtitle && subtitle) ? (' | ' + subtitle) : '');
+    if (pageNumber) {
+      title += ' | ' + pageNumber;
+      listDescription = 'AI 冲浪指南文章列表' + pageNumber + '，按发布日期从新到旧浏览 AI 工具实测、网络配置教程与账号使用指南。';
+    }
   } else if (is_archive()) {
-    title = __('title.archive') + title_suffix;
+    title = archivePeriod + '文章归档' + (pageNumber ? ' · ' + pageNumber : '') + title_suffix;
+    listDescription = '浏览 AI 冲浪指南的' + archivePeriod + '文章归档' + pageNumber + '，按发布时间查找 AI 模型实测、电脑与手机网络配置、海外应用和账号使用教程。';
   } else if (is_category()) {
     title = __('title.category') + ': ' + page.category + title_suffix;
   } else if (is_tag()) {
@@ -22,7 +30,7 @@
     } else if (page.type === 'categories') {
       title = __('title.category') + title_suffix;
     } else {
-      title = page.title + title_suffix;
+      title = (page.seo_title || page.title) + title_suffix;
     }
   }
 
@@ -68,7 +76,7 @@ if theme.sougou_site_verification
 
 // SEO：meta description 统一在此计算（front-matter description 优先，文章/页面通用，兜底站点描述）
 // 传给 open_graph helper 统一输出——否则 helper 会隐式截取正文再输出一条，造成全站双 description
-- var meta_description = page.description ? String(page.description).replace(/<[^>]+>/g, '').trim().substring(0, 160) : description;
+- var meta_description = page.description ? String(page.description).replace(/<[^>]+>/g, '').trim().substring(0, 160) : (listDescription || description);
 
 // og:image 兜底：文章页有 photos/top_image 走默认；首页/关于等无图页传站点 banner，
 // 保证社交分享（微信/QQ/Twitter/Telegram）永远有缩略图；有图页用大图分享卡

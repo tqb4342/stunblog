@@ -1,11 +1,11 @@
 ---
 title: AI 视频生成工具怎么选（2026）：可灵、即梦、海螺、通义万相成本与规格对比
 date: 2026-12-15 10:30:00
-updated: 2026-12-15 10:30:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [AI视频, AI视频生成, 可灵, 即梦, 海螺, 通义万相, 文生视频, 图生视频]
 keywords: ai视频生成工具,ai视频生成哪个好,ai视频生成软件推荐,可灵和即梦哪个好,sora2停服,ai视频生成多少钱,可灵会员价格,即梦积分,ai视频去水印,ai漫剧工具,文生视频工具,图生视频工具,ai视频生成免费,国产ai视频工具,ai短视频生成工具,ai视频提示词,ai视频提示词怎么写,视频生成提示词公式,ai视频制作教程
-description: AI 视频生成工具怎么选？Sora 2 已于 2026 年 4 月停服，旧教程推荐的名单早就过期。本文按官方页面核对可灵、即梦、海螺、通义万相与 Veo、Runway 的规格、免费额度和真实成本：一条 5 秒和 30 秒视频分别要花多少钱、免费档的三条硬限制（水印、不可商用、720P 锁）、宣传的 4K 与实际能用到差多少，另附按场景对号入座。
+description: 可灵、即梦、海螺、通义万相生成 5 秒和 30 秒视频各要花多少钱？对比免费额度、分辨率、水印和商用条件，附 Veo 与 Runway 选型建议。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aivideo.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-aivideo.webp]
 related:

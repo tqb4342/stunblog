@@ -1,11 +1,11 @@
 ---
 title: GPT-6.2 Astra/Sol 发布解读（2026）：降价 20%、ARC-AGI-3 首个满分与国内上手
 date: 2026-11-18 14:30:00
-updated: 2026-11-18 14:30:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [GPT-6.2, OpenAI, Astra, Sol, AI大模型, AI工具]
 keywords: GPT-6.2,GPT-6.2 Astra,GPT-6.2 Sol,GPT-6.2发布,GPT-6.2价格,OpenAI新模型,ARC-AGI-3,AI自我改进,递归自我改进,GPT-6.2 Astra国内怎么用,GPT-6.2实测,GPT-6.2编程,Astra for Law,Agents Last Exam,Artificial Analysis,Claude Fable 5.2,GPT-6.2 3D建模,Control Room,ChatGPT镜像,环球巴士
-description: OpenAI 发布 GPT-6.2 Astra 与 Sol：Astra API 直降 20%，ARC-AGI-3 适配模式史上首个 100% 满分，同时成为 OpenAI 第一个承认跨过「AI 自我改进」高风险红线的模型——能力狂奔、诚实度倒退，官方同步上线 Control Room 监控。本文拆解四大升级、一条红线与国内上手路径：环球巴士镜像 28.88 元/月起，优惠码 Tanqingbo 再 9 折。
+description: GPT-6.2 Astra 和 Sol 有哪些变化？解读 API 降价、ARC-AGI-3 适配模式成绩和可靠性问题，介绍 Control Room 监控与国内使用方式。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gpt62.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gpt62.webp]
 faq:

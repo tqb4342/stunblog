@@ -1,11 +1,11 @@
 ---
 title: Kimi K3.1 Pro 实测（2026）：草图变 3D 网页、全球第四，免费就能用
 date: 2026-11-20 17:30:00
-updated: 2026-11-20 17:30:00
+updated: 2026-12-30 23:14:17
 categories: AI工具
 tags: [Kimi, K3.1 Pro, 月之暗面, AI工具, AI大模型, 3D建模]
 keywords: Kimi K3.1 Pro,Kimi K3.1,kimi k3.1怎么样,K3.1 Pro实测,Kimi 3D建模,K3.1 Pro跑分,Terminal-Bench,Kimi K3.1 Pro价格,kimi k3.1发布,K3.1 Pro Highspeed,免费3D建模AI,Kimi 3D Make,kimi k3.1 pro怎么用,3D Make怎么用,国产大模型,kimi国内直连,不用翻墙的AI,K3.1 Pro和GPT对比
-description: Kimi K3.1 Pro 实测：全球智能指数 55 分（发布时第四）、Terminal-Bench 4.0 冲到 65.7，3 万亿参数 1M 上下文，价格约是 GPT-6.2 Astra 的四分之一。实测文字到 Blender 到网页的 3D 建模一条龙、云端 3D Make，以及该不该从 K3 换过来——国内直连、免费额度就能用，网络没配置好也能上手。
+description: Kimi K3.1 Pro 能把手绘草图做成 3D 网页吗？看 Blender 建模到网页展示的实测过程，对比云端 3D Make、免费额度和从 K3 升级的成本。
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-kimi31.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-kimi31.webp]
 faq:
