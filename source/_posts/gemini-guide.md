@@ -1,7 +1,7 @@
 ---
 title: Gemini 国内怎么用（2026）：地区限制、网络准备到免费上手
 date: 2026-12-07 21:40:00
-updated: 2026-12-07 21:40:00
+updated: 2026-12-31 09:01:58
 categories: AI工具
 tags: [Gemini, Google, AI工具, 大模型, 科学上网]
 keywords: Gemini国内怎么用,Gemini打不开,Gemini不支持你所在的地区,Gemini注册教程,Gemini免费版,Gemini中文,Gemini API怎么用,Gemini Advanced订阅,Gemini香港能用吗,谷歌Gemini,Gemini官网,Gemini手机版,Gemini登录谷歌账号,Gemini视频生成,Gemini使用教程
@@ -9,12 +9,12 @@ description: Gemini 在国内怎么用？谷歌区域限制加网络封锁两道
 top_image: https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gemini.webp
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/banner-gemini.webp]
 related:
+  - slug: deepseek-gemini-vision
+    text: DeepSeek 识图 vs Gemini：截图、表格、图表同题实测
   - slug: gemini-4-argon
     text: Gemini 4 Argon 全解读（2026）：12 项屠榜、价格到国内上车指南
   - slug: ai-tools-guide
     text: AI 工具哪个好用（2026）：ChatGPT、Gemini、Kimi 实测对比与选型指南
-  - slug: chatgpt-vpn-guide
-    text: ChatGPT 国内使用教程（2026）：访问、邮箱注册到上手全流程
   - slug: ai-llm-buy-guide
     text: ChatGPT/Claude/Gemini/Grok 怎么买便宜（2026）：AI 大模型合租充值教程与 9 折优惠码
   - slug: best-vpn-guide
@@ -118,6 +118,8 @@ Gemini 在国内用不了，是两个独立的原因叠在一起。搞混了就�
 ## 五、账号与付费：免费版到底够不够
 
 **免费版能干的**：聊天写作、上传图片让它分析、写代码调试、翻译总结、基础模型的长上下文。日常八成需求到这里就结束了。
+
+想知道表格里空着的格子会不会被识别成 0？我拿一张对账单做了 [Gemini 和 DeepSeek 识图对比](/deepseek-gemini-vision/)，还附了报错截图和柱状图，可以下载原图自己试。
 
 **免费版拿不到的**：
 

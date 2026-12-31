@@ -1,21 +1,21 @@
 ---
 title: DeepSeek多模态识图实测（2026）：V4.1 Flash图片识别、接入与价格
 date: 2026-11-09 10:00:00
-updated: 2026-12-30 23:18:05
+updated: 2026-12-31 09:01:58
 categories: AI工具
 tags: [DeepSeek, 多模态, AI工具, 图像识别]
 keywords: deepseek多模态,deepseek看图,deepseek v4.1,deepseek v4.1 flash,deepseek-flash,deepseek vision,deepseek接入教程,deepseek价格,deepseek识图,deepseek图像识别,deepseek api,deepseek-v4-flash-vision-exp,大模型多模态,多模态模型,ai识图,发票识别,报错截图识别,deepseek怎么接入,deepseek能看图吗
 description: DeepSeek 多模态能看图吗？看网页复刻、报错定位和发票识别三组实测，附 V4.1 Flash 图片上传示例、识图失败排查和单次 API 费用估算。
 photos: [https://tqb4342.oss-cn-guangzhou.aliyuncs.com/img/deepseek-vision-banner.webp]
 related:
+  - slug: deepseek-gemini-vision
+    text: DeepSeek 识图 vs Gemini：截图、表格、图表同题实测
   - slug: deepseek-harness-guide
     text: DeepSeek Harness 教程（2026）：安装配置、四种模式与插件玩法
   - slug: gemini-guide
     text: Gemini 国内怎么用（2026）：地区限制、网络准备到免费上手
   - slug: kimi-k31-pro-guide
     text: Kimi K3.1 Pro 实测（2026）：草图变 3D 网页、全球第四，免费就能用
-  - slug: multimodel-game-assets
-    text: DeepSeek 1017 批量造游戏素材（2026）：多模型分工与成本账全拆解
   - slug: ai-tools-network-guide
     text: AI 编程工具连不上？Trae / Cursor / Codex 网络配置一篇搞定（2026）
 faq:
@@ -149,4 +149,4 @@ Flash 的图像理解按输入和输出 token 计费。图片计入输入，输�
 
 ## 写在最后
 
-同一张报错图也可以拿到 [Gemini](/gemini-guide/) 里试。先让两个模型逐字抄错误，再比修复方案，能分清问题出在读图还是推理。想看更多图片任务，可以接着看 [Kimi 草图转网页](/kimi-k31-pro-guide/) 和 [多模型协作制作游戏素材](/multimodel-game-assets/)。更多工具收在 [AI 工具箱](/ai-tools/)。
+我又拿同一组截图给 DeepSeek 和 [Gemini](/gemini-guide/) 各做了一遍。两边都读对了报错行号和货号，核账时的区别在 [DeepSeek 和 Gemini 识图同题实测](/deepseek-gemini-vision/) 里，原图和回答都能下载。想看更多图片任务，可以接着看 [Kimi 草图转网页](/kimi-k31-pro-guide/) 和 [多模型协作制作游戏素材](/multimodel-game-assets/)。更多工具收在 [AI 工具箱](/ai-tools/)。
